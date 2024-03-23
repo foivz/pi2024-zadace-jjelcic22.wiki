@@ -60,17 +60,13 @@ Radnici koji su zaduženi za održavanje vozni redova će u slučaju trajnih pro
 
 ## 3. Funkcionalni zahtjevi
 
-Identifikator | FZ5
+Identifikator |FZ5
 -- | --
 Zahtjev | Sustav će omogućiti praćenje trenutne lokacije pojedinog autobusa
-
-Obrazloženje | Iz sigurnosnih i logističkih razloga potrebno je znati gdje se  svaki od autobusa u pojedinom trenutku nalazi , iz razloga  kao što su na primjer određeni zastoj koji može biti spriječen dojavom vozaču i samim time izbjegavanje duljeg kašnjenja u voznom redu. 
-Ova značajka je također jako bitna iz razloga što je trenutno stanje vozila u voznom parku poduzeća jako bitna informacija jer ako nema slobodnog mjesta , autobus koji dolazi neće imati prostor za iskrcavanje putnika . 
-Korisnici tipa klijent će također biti u mogućnosti koristiti ovu funkcionalnost , kako bi u slučaju kašnjenje prijevoza bili opskrbljeni informacijom o njegovoj trenutnoj lokaciji .
-
-Način   provjere | U aplikaciji sustava korisnik će moći provjeriti trenutnu lokaciju određenog prijevoza tako što će pronaći prijevoz u aplikaciji , te kliknuti na gumb „prikaži trenutnu lokaciju“. Te će dobiti prikaz koji je dobiven uz pomoć GPS odašiljača.
+Obrazloženje | Iz sigurnosnih i statistički razloga potrebno je znati gdje se svaki od autobusa u pojedinom trenutku nalazi , iz razloga 
+Način   provjere | Iz sigurnosnih i logističkih razloga potrebno je znati gdje se  svaki od autobusa u pojedinom trenutku nalazi , iz razloga  kao što su na primjer određeni zastoj koji može biti spriječen dojavom vozaču i samim time izbjegavanje duljeg kašnjenja u voznom redu. Ova značajka je također jako bitna iz razloga što je trenutno stanje vozila u voznom parku poduzeća jako bitna informacija jer ako nema slobodnog mjesta , autobus koji dolazi neće imati prostor za iskrcavanje putnika .Korisnici tipa klijent će također biti u mogućnosti koristiti ovu funkcionalnost , kako bi u slučaju kašnjenje prijevoza bili opskrbljeni informacijom o njegovoj trenutnoj lokaciji.
 Prioritet   [1-5] | 3
-Izvor/Porijeklo |Dokument : Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
 ### 3.1. Dinamika realizacije zahtjeva
 
 
