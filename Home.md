@@ -12,6 +12,7 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 * Korisnik – svaki pojedinac koji će koristiti ovo rješenje za kupnju autobusnih karata te provjere voznog reda , te također pojedinci koji se bave održavanjem sustava kao što su na primjer zaposlenici Gradskih autobusa Varaždin
 * Izdavatelj – Gradski autobusi Varaždin
 * ZET -  Zagrebački električni tramvaj
+* Administrator - način pristupa u sustavu koji omogućuje dodavanje novog sadržaja i mijenjanje trenutnog
 
 ### 1.4. Reference
 * Predložak temeljen na IEEE 830-1998 dokumentu
@@ -109,6 +110,23 @@ Obrazloženje |Iz sigurnosnih i logističkih razloga potrebno je znati gdje se  
 Način   provjere | U aplikaciji sustava korisnik će moći provjeriti trenutnu lokaciju određenog prijevoza tako što će pronaći prijevoz u aplikaciji , te kliknuti na gumb "prikaži trenutnu lokaciju". Te će dobiti prikaz koji je dobiven uz pomoć GPS odašiljača.
 Prioritet   [1-5] | 3
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+
+Identifikator |FZ7
+-- | --
+Zahtjev | Sustav će omogućiti definiranje autobusnih stanica i voznog reda od strane administratora
+Obrazloženje | Informacije kao što su stanica polaska određenog autobusa i informacije koje pruža vozni red su krucijalne kako bi poslovanje moglo funkcionirat, definiranje ovih pojmova je neizbježno. Izmjene podataka nakon početnog postavljana su naravno očekivane, te ako ne postoji način da se izmjene provedu čitav sustav će biti beskoristan.
+Način   provjere | Zaposlenici će u  aplikaciji sustava  u odjeljku za vozni red po već postavljenom formatu unositi podatke o prijevozima i samim time ispunjavati vozni red , na isti način će unositi podatke o stanicama. Izmjene će biti moguće na način da odaberu stavku koju žele izmijeniti te nakon izmjene pritisnuti gumb "Ažuriraj" kako bi spremili promjene.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+
+Identifikator |FZ8
+-- | --
+Zahtjev | Sustav će omogućiti recenziju usluge
+Obrazloženje | Realizacijom ovog zahtjeva će se uvelike uštediti vrijeme i smanjiti svakodnevni teret vozača autobusa , trajanje vozova će se znatno smanjiti te će se samo poslovanje poduzeća modernizirati .
+Način   provjere | Korisnik će jednostavno sustavu preko mobilne ili web aplikacije , odabrati željeni prijevoz i pritisnuti gumb na kojemu piše "Kupi kartu". Nakon toga korisnik unosi podatke o načinu plaćanja i nakon što su oni verificirani i kupnja je potvrđena , korisnik će unutar aplikacije dobiti potvrdu o kupnji karte.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+
 ### 3.1. Dinamika realizacije zahtjeva
 
 
