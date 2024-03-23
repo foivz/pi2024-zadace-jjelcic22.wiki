@@ -6,7 +6,7 @@
 ### 1.1. Svrha
 Ovaj dokument predstavlja specifikaciju softverskih zahtjeva koje zahtijevaju Gradski autobusi Varaždin za željeni sustav koji će biti korišten u svrhu svakodnevnog autobusnog prijevoza. Dokument je namijenjen vodećem odboru Gradskih autobusa Varaždin kao moguće rješenje za njihov zahtjev o novom sustavu koji im je potreban.
 ### 1.2. Opseg
-Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će navedeno rješenje služiti kako bi se lakše odvijala kupnja(od strane korisnika) , prodaja(od strane izdavatelja) , te kako bi korisniku bio olakšan način provjere vremena i cijena vozova . Najveće olakšanje koje će se osjetiti uz pomoć MAVZ-a jest velika ušteda vremena od strane korisnika i izdavatelja , korisnici neće morati čekati u redovima kako bi kupili karte te će imati pristup rasporedu svih prijevoza na vlastitom mobilnom uređaju(mobilna aplikacija) ili osobnom računalu(web aplikacija) , također se rješava problem loše vidljivosti autobusnih linija i voznog reda  i praćenje autobusnih prijevoza što uključuje okvirno vrijeme dolaska i odlaska sa stanice te vrijeme dolaska na željeno odredište .
+Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će navedeno rješenje služiti kako bi se lakše odvijala kupnja(od strane korisnika) , prodaja(od strane izdavatelja) , te kako bi korisniku bio olakšan način provjere vremena i cijena vozova . Najveće olakšanje koje će se osjetiti uz pomoć MAVZ-a jest velika ušteda vremena od strane korisnika i izdavatelja , korisnici neće morati čekati u redovima kako bi kupili karte te će imati pristup rasporedu svih prijevoza na vlastitom mobilnom uređaju(mobilna aplikacija) ili osobnom računalu(web aplikacija) , također se rješava problem loše vidljivosti autobusnih linija i voznog reda  i praćenje autobusnih prijevoza što uključuje okvirno vrijeme dolaska i odlaska sa stanice te vrijeme dolaska na željeno odredište . Minimiziranje kontakta vozača s putnicima je također jedna od beneficija koje će ovo rješenje donijeti zbog samostalnog skeniranja karata i online kupnje karata ili kupnje na kiosku , što će znatno smanjiti posao vozača i samim time ubrzati brojne druge aspekte putovanja autobusom.
 ### 1.3. Definicije, akronimi i skraćenice
 * MAVZ – Moderni Autobusi Varaždin – softversko rješenje
 * Korisnik – svaki pojedinac koji će koristiti ovo rješenje za kupnju autobusnih karata te provjere voznog reda , te također pojedinci koji se bave održavanjem sustava kao što su na primjer zaposlenici Gradskih autobusa Varaždin
@@ -24,13 +24,12 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 ## 2. Općeniti opis
 
 ### 2.1. Perspektiva proizvoda
-MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Zaduženi pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi. Broj putnika će se bilježiti kroz aplikaciju i očitavanjem karte na ulazu u autobus.
+MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Zaduženi pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi. Broj putnika će se bilježiti  očitavanjem karte na ulazu u autobus.
 Neki od protokola koji će biti korišteni putem MAVZ-a su  3D Secure protokol (kod online plaćanja ) , te će također postojati korisnička služba koja će se baviti problemima novih korisnika koji još nisu naučili koristiti aplikaciju. Korisnička služba će se sastojati od zaposlenika koji će proći temeljitu obuku za tu ulogu. 
 ### 2.2. Funkcije proizvoda
 Glavne funkcije proizvoda bi bile :
 * Pregled voznog reda – korisnici će biti u mogućnosti preko MAVZ aplikacije vidjeti vozni red čak tjednima ( u budućnosti i mjesecima ) unaprijed 
 * Online kupnja karata – biti će omogućena beskontaktna kupnja karata putem aplikacije , što će znatno olakšati posao i korisniku i izdavaču
-* Praćenje stanja putnika u autobusu preko prijave u aplikaciji ili očitavanjem karte na ulazu – putnici će preko aplikacije sustavu dati informaciju o tome jesu li ušli u autobus i kada su izaći
 * Praćenje lokacije vozila – prikaz trenutne lokacije svakog pojedinog vozila Gradskih autobusa Varaždin
 * Definiranje autobusnih stanica i voznog reda – uspostavljanje preciznih i jasnih lokacija na kojima bi putnici ulazili i izlazili iz autobusa te rasporeda budućih prijevoza
 * Recenzije usluga – korisnici će imati mogućnost ostavljanja recenzije nakon svake vožnje
@@ -46,15 +45,14 @@ Zaposlenici Gradskih autobusa Varaždin će imati malo drugačiji pristup sustav
 
 ### 2.4. Ograničenja
 Softversko rješenje ne smije imati previše neosnovnih funkcionalnosti iz samog razloga što će njegovi pretežiti korisnici kategorije klijenta biti starije demografije , te takvi korisnici većinom preferiraju jednostavnost i lako snalažljivost . 
-Broj putnika u autobusu ne mora uvijek biti u potpunosti točan jer se može dogoditi da netko nije u mogućnosti pribilježiti svoje prisustvo ili jednostavno korisnik može zaboraviti odgovoriti na upit ili skenirati kartu na ulazu. 
-Također uvijek se može dogoditi da se u autobusu nalaze putnici koji nisu kupili kartu,  te njih sustav neće biti u mogućnosti zabilježiti.
+Broj putnika u autobusu ne mora uvijek biti u potpunosti točan jer se može dogoditi da netko nije u mogućnosti očitati svoju kartu ( čitači na ulazim su blokirani ili je kod na karti neispravan ) ili jednostavno korisnik može zaboraviti skenirati kartu na ulazu. 
+Također uvijek se može dogoditi da se u autobusu nalaze putnici koji nisu kupili kartu .
 Ne postoji savršen način kako navesti sve korisnike da zabilježe svoje prisustvo u autobusu.
 
 ### 2.5. Pretpostavke i ovisnosti
-Neke od pretpostavki na kojima se temelji ovaj sustav jesu da će korisnik koji je kupio kartu na kiosku sjesti u prijevoz za koji je kupio kartu te će ga sustav automatski pribilježiti kao putnika koji je u autobusu od polazišta do odredišta koji su navedeni na karti. 
-Također se vodi pretpostavka da će putnici predbilježavati svoju prisutnost , to jest ulaze i izlaze s autobusa . U početku je to nemoguće za očekivati ,  no s vremenom i s poticajima kako što bi na primjer bili „Za svaku petnaestu pribilježenu prisutnost u busu  dobivaš besplatnu vožnju“ postoji dobra mogućnost da bi se predbilježivanje prisustva na vožnjama znatno povećalo . 
+Neke od pretpostavki na kojima se temelji ovaj sustav jesu da će putnici predbilježavati svoju prisutnost , to jest skenirati svoju kartu na ulazu . U početku je to nemoguće za očekivati u velikoj mjeri ,  no s vremenom i s poticajima kako što bi na primjer bili „Za svaku petnaestu pribilježenu prisutnost u busu  dobivaš besplatnu vožnju“ postoji dobra mogućnost da bi se predbilježivanje prisustva na vožnjama znatno povećalo , također povremene patrole nebi bile loša ideja.
 Sustav će ovisiti o vozačima koji će biti zaduženi za bilježenje neočekivani smetnji koje mogu iskrsnuti i promijeniti vozni red za taj dan na primjer . 
-Radnici koji su zaduženi za održavanje vozni redova će u slučaju trajnih promjena u voznom redu morati promijeniti vozove koji su postavljeni na automatsko postavljane ( većinom svi prijevozi  )  ili u slučaju ukidanja određene linije ili voza . 
+Radnici poduzeća koji su zaduženi za održavanje vozni redova će u slučaju trajnih promjena u voznom redu morati promijeniti vozove koji su postavljeni na automatsko postavljane ( većinom svi prijevozi  )  ili u slučaju ukidanja određene linije ili voza . 
 
 ### 2.6. Ostalo
 
