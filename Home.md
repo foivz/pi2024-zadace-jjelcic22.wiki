@@ -60,11 +60,20 @@ Radnici koji su zaduženi za održavanje vozni redova će u slučaju trajnih pro
 
 ## 3. Funkcionalni zahtjevi
 
+
+Identifikator |FZ1
+-- | --
+Zahtjev | Sustav će omogućiti registraciju i prijava u sustav
+Obrazloženje | Registracija će biti potrebna kako bi korisnici napravili korisnički račun jer bez njega korištenje sustava nije moguće. Registracija će biti potrebna samo u slučaju ako korisnik već nije u posjedovanju napravljenog računa. Nakon prve registracije će biti potrebna prijava na korisnički račun kako bi se mogla koristiti aplikacija samog sustava. 
+Način   provjere | Pri prvom ulasku u aplikaciju sustava od korisnika će biti zatražena registracija kako bi nastavio dalje. Također svaki idući put će biti potrebna samo prijava. Ova funkcija je potrebna iz brojnih razloga kao što su spremanje korisnički podataka ( što će olakšati online kupnju karte ) , također je potrebna kako bi sustav moga razlikovati običnog klijenta i administratora ( zaposlenik Gradskog autobusi Varaždin ) .
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+
 Identifikator |FZ5
 -- | --
 Zahtjev | Sustav će omogućiti praćenje trenutne lokacije pojedinog autobusa
-Obrazloženje | Iz sigurnosnih i statistički razloga potrebno je znati gdje se svaki od autobusa u pojedinom trenutku nalazi , iz razloga 
-Način   provjere | Iz sigurnosnih i logističkih razloga potrebno je znati gdje se  svaki od autobusa u pojedinom trenutku nalazi , iz razloga  kao što su na primjer određeni zastoj koji može biti spriječen dojavom vozaču i samim time izbjegavanje duljeg kašnjenja u voznom redu. Ova značajka je također jako bitna iz razloga što je trenutno stanje vozila u voznom parku poduzeća jako bitna informacija jer ako nema slobodnog mjesta , autobus koji dolazi neće imati prostor za iskrcavanje putnika .Korisnici tipa klijent će također biti u mogućnosti koristiti ovu funkcionalnost , kako bi u slučaju kašnjenje prijevoza bili opskrbljeni informacijom o njegovoj trenutnoj lokaciji.
+Obrazloženje |Iz sigurnosnih i logističkih razloga potrebno je znati gdje se  svaki od autobusa u pojedinom trenutku nalazi , iz razloga  kao što su na primjer određeni zastoj koji može biti spriječen dojavom vozaču i samim time izbjegavanje duljeg kašnjenja u voznom redu. Ova značajka je također jako bitna iz razloga što je trenutno stanje vozila u voznom parku poduzeća jako bitna informacija jer ako nema slobodnog mjesta , autobus koji dolazi neće imati prostor za iskrcavanje putnika .Korisnici tipa klijent će također biti u mogućnosti koristiti ovu funkcionalnost , kako bi u slučaju kašnjenje prijevoza bili opskrbljeni informacijom o njegovoj trenutnoj lokaciji.
+Način   provjere | U aplikaciji sustava korisnik će moći provjeriti trenutnu lokaciju određenog prijevoza tako što će pronaći prijevoz u aplikaciji , te kliknuti na gumb "prikaži trenutnu lokaciju". Te će dobiti prikaz koji je dobiven uz pomoć GPS odašiljača.
 Prioritet   [1-5] | 3
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
 ### 3.1. Dinamika realizacije zahtjeva
