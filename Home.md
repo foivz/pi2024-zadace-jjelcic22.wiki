@@ -69,7 +69,7 @@ Zahtjev | Sustav će omogućiti registraciju i prijava u sustav
 Obrazloženje | Registracija će biti potrebna kako bi korisnici napravili korisnički račun jer bez njega korištenje sustava nije moguće. Registracija će biti potrebna samo u slučaju ako korisnik već nije u posjedovanju napravljenog računa. Nakon prve registracije će biti potrebna prijava na korisnički račun kako bi se mogla koristiti aplikacija samog sustava. 
 Način   provjere | Pri prvom ulasku u aplikaciju sustava od korisnika će biti zatražena registracija kako bi nastavio dalje. Također svaki idući put će biti potrebna samo prijava. Ova funkcija je potrebna iz brojnih razloga kao što su spremanje korisnički podataka ( što će olakšati online kupnju karte ) , također je potrebna kako bi sustav moga razlikovati običnog klijenta i administratora ( zaposlenik Gradskog autobusi Varaždin ) .
 Prioritet   [1-5] | 1
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 Identifikator |FZ2
 -- | --
@@ -77,7 +77,7 @@ Zahtjev | Sustav će omogućiti kupnju karata online
 Obrazloženje | Realizacijom ovog zahtjeva će se uvelike uštediti vrijeme i smanjiti svakodnevni teret vozača autobusa , trajanje vozova će se znatno smanjiti te će se samo poslovanje poduzeća modernizirati .
 Način   provjere | Korisnik će jednostavno sustavu preko mobilne ili web aplikacije , odabrati željeni prijevoz i pritisnuti gumb na kojemu piše "Kupi kartu". Nakon toga korisnik unosi podatke o načinu plaćanja i nakon što su oni verificirani i kupnja je potvrđena , korisnik će unutar aplikacije dobiti potvrdu o kupnji karte.
 Prioritet   [1-5] | 1
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 Identifikator |FZ3
 -- | --
@@ -85,7 +85,7 @@ Zahtjev | Sustav će omogućiti pregled voznog reda
 Obrazloženje | Jedna od glavni žalbi klijenata koji korisne prijevoze Gradskih autobusa Varaždin jest kako prikaz autobusni linija i voznog reda nije jasno vidljiv te će digitalni prikaz unutar aplikacije poboljšati korisničko iskustvo svakog od tih klijenata.
 Način   provjere | Korisnik će kako bi pristupio digitalnom prikazu  autobusni linija  u nekoliko koraka u sekciji vozni red odabrati opciju prikaži vozni red. Na taj način će imati jasno vidljiv pristup potrebnim informacijama kao što su vrijeme polaska , prikaz autobusnih linija i peron na kojemu će se ukrcati na željeni prijevoz.
 Prioritet   [1-5] | 1
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 Identifikator |FZ4
 -- | --
@@ -93,7 +93,7 @@ Zahtjev | Sustav će omogućiti skeniranje karte na ulazu u autobus
 Obrazloženje | Realizacijom ovog zahtjeva će se uvelike uštediti vrijeme i smanjiti svakodnevni teret vozača autobusa , trajanje vozova će se znatno smanjiti te će se samo poslovanje poduzeća modernizirati .
 Način   provjere | Nakon što putnik kupi svoju kartu , na ulazu u autobus će očitati svoju kartu i samim time zabilježiti svoje prisustvo na istom prijevozu.
 Prioritet   [1-5] | 1
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 Identifikator |FZ5
 -- | --
@@ -101,7 +101,7 @@ Zahtjev | Sustav će omogućiti praćenje stanja putnika
 Obrazloženje | Poznat broj putnika je od koristi i klijentu i poduzeću , klijentu jer može znati jel ima prostora u autobusu i hoće li uhvatit sjedeće mjesto na primjer , a poduzeću zbog analitičkih podataka i brojnih drugi razloga.
 Način   provjere | Samim skeniranjem karte na ulazu , korisnik će biti zabilježen u sustav kao putnik u autobusu , te će se smatrati da je izašao nakon određenog perioda , o trajanju tog vremenskog perioda će biti potrebno dodatno savjetovanje sa zaposlenicima Gradskih autobusa Varaždin.
 Prioritet   [1-5] | 3
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 Identifikator |FZ6
 -- | --
@@ -109,7 +109,7 @@ Zahtjev | Sustav će omogućiti praćenje trenutne lokacije pojedinog autobusa
 Obrazloženje |Iz sigurnosnih i logističkih razloga potrebno je znati gdje se  svaki od autobusa u pojedinom trenutku nalazi , iz razloga  kao što su na primjer određeni zastoj koji može biti spriječen dojavom vozaču i samim time izbjegavanje duljeg kašnjenja u voznom redu. Ova značajka je također jako bitna iz razloga što je trenutno stanje vozila u voznom parku poduzeća jako bitna informacija jer ako nema slobodnog mjesta , autobus koji dolazi neće imati prostor za iskrcavanje putnika .Korisnici tipa klijent će također biti u mogućnosti koristiti ovu funkcionalnost , kako bi u slučaju kašnjenje prijevoza bili opskrbljeni informacijom o njegovoj trenutnoj lokaciji.
 Način   provjere | U aplikaciji sustava korisnik će moći provjeriti trenutnu lokaciju određenog prijevoza tako što će pronaći prijevoz u aplikaciji , te kliknuti na gumb "prikaži trenutnu lokaciju". Te će dobiti prikaz koji je dobiven uz pomoć GPS odašiljača.
 Prioritet   [1-5] | 3
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 Identifikator |FZ7
 -- | --
@@ -117,15 +117,23 @@ Zahtjev | Sustav će omogućiti definiranje autobusnih stanica i voznog reda od 
 Obrazloženje | Informacije kao što su stanica polaska određenog autobusa i informacije koje pruža vozni red su krucijalne kako bi poslovanje moglo funkcionirat, definiranje ovih pojmova je neizbježno. Izmjene podataka nakon početnog postavljana su naravno očekivane, te ako ne postoji način da se izmjene provedu čitav sustav će biti beskoristan.
 Način   provjere | Zaposlenici će u  aplikaciji sustava  u odjeljku za vozni red po već postavljenom formatu unositi podatke o prijevozima i samim time ispunjavati vozni red , na isti način će unositi podatke o stanicama. Izmjene će biti moguće na način da odaberu stavku koju žele izmijeniti te nakon izmjene pritisnuti gumb "Ažuriraj" kako bi spremili promjene.
 Prioritet   [1-5] | 1
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 Identifikator |FZ8
 -- | --
 Zahtjev | Sustav će omogućiti recenziju usluge
-Obrazloženje | Realizacijom ovog zahtjeva će se uvelike uštediti vrijeme i smanjiti svakodnevni teret vozača autobusa , trajanje vozova će se znatno smanjiti te će se samo poslovanje poduzeća modernizirati .
-Način   provjere | Korisnik će jednostavno sustavu preko mobilne ili web aplikacije , odabrati željeni prijevoz i pritisnuti gumb na kojemu piše "Kupi kartu". Nakon toga korisnik unosi podatke o načinu plaćanja i nakon što su oni verificirani i kupnja je potvrđena , korisnik će unutar aplikacije dobiti potvrdu o kupnji karte.
-Prioritet   [1-5] | 1
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+Obrazloženje | U dokumentu "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika" poduzeće je navelo kako im je u cilju saslušati žalbe svoji klijenata te na temelju njih poboljšati svoju uslugu. Recenzijom usluge putem aplikacije sustava će biti znatno lakse zaprimiti žalbe klijenata i samim time brže reagirati.
+Način   provjere | Svaki korisnik aplikacije koji je registriran u sustav će imati mogućnost , nakon što vožnja završi,   ocijeniti svoje iskustvo prilikom vožnje autobusom te uz ocjenu napisati i komentar po želji, ovim akcijama klijenti mogu izraziti svoje zadovoljstvo ili nezadovoljstvo , poduzeće može brže djelovati na situaciju.
+Prioritet   [1-5] |2
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
+
+Identifikator |FZ8
+-- | --
+Zahtjev | Sustav će omogućiti izradu izvještaja
+Obrazloženje | U dokumentu "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika" poduzeće je navelo kako im je u cilju saslušati žalbe svoji klijenata te na temelju njih poboljšati svoju uslugu. Recenzijom usluge putem aplikacije sustava će biti znatno lakse zaprimiti žalbe klijenata i samim time brže reagirati.
+Način   provjere | Svaki korisnik aplikacije koji je registriran u sustav će imati mogućnost , nakon što vožnja završi,   ocijeniti svoje iskustvo prilikom vožnje autobusom te uz ocjenu napisati i komentar po želji, ovim akcijama klijenti mogu izraziti svoje zadovoljstvo ili nezadovoljstvo , poduzeće može brže djelovati na situaciju.
+Prioritet   [1-5] |2
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 ### 3.1. Dinamika realizacije zahtjeva
 
