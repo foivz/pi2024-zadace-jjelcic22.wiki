@@ -40,8 +40,15 @@ Glavne funkcije proizvoda bi bile :
 * Registracija i prijava u sustav – korisnik će biti obavezan izvršiti registraciju kako bi pristupio sustavu ili prijavu , ako je već registriran .
 
 ### 2.4. Ograničenja
+Softversko rješenje ne smije imati previše neosnovnih funkcionalnosti iz samog razloga što će njegovi pretežiti korisnici kategorije klijenta biti starije demografije , te takvi korisnici većinom preferiraju jednostavnost i lako snalažljivost . 
+Broj putnika u autobusu ne mora uvijek biti u potpunosti točan jer se može dogoditi da netko nije u mogućnosti pribilježiti svoje prisustvo ili jednostavno korisnik može zaboraviti odgovoriti na upit .
+Također uvijek se može dogoditi da se u autobusu nalaze putnici koji nisu kupili kartu,  te njih sustav neće biti u mogućnosti zabilježiti.
 
 ### 2.5. Pretpostavke i ovisnosti
+Neke od pretpostavki na kojima se temelji ovaj sustav jesu da će korisnik koji je kupio kartu na kiosku sjesti u prijevoz za koji je kupio kartu te će ga sustav automatski pribilježiti kao putnika koji je u autobusu od polazišta do odredišta koji su navedeni na karti. 
+Također se vodi pretpostavka da će putnici predbilježavati svoju prisutnost , to jest ulaze i izlaze s autobusa . U početku je to nemoguće za očekivati ,  no s vremenom i s poticajima kako što bi na primjer bili „Za svaku petnaestu pribilježenu prisutnost u busu  dobivaš besplatnu vožnju“ postoji dobra mogućnost da bi se predbilježivanje prisustva na vožnjama znatno povećalo . 
+Sustav će ovisiti o vozačima koji će biti zaduženi za bilježenje neočekivani smetnji koje mogu iskrsnuti i promijeniti vozni red za taj dan na primjer . 
+Radnici koji su zaduženi za održavanje vozni redova će u slučaju trajnih promjena u voznom redu morati promijeniti vozove koji su postavljeni na automatsko postavljane ( većinom svi prijevozi  )  ili u slučaju ukidanja određene linije ili voza . 
 
 ### 2.6. Ostalo
 
@@ -61,9 +68,15 @@ Izvor/Porijeklo | Naziv dokumenta kojim je zahtjev   propisan ili dionika koji j
 
 ## 4. Nefunkcionalni zahtjevi
 
-### 4.1. Izgled softvera
+### 4.1. Nefunkcionalni zahtjev 1 
+Sa strane klijenta aplikacija samog sustava ne smije biti prekomplicirana za upotrebu , jer kao što je i ranije navedeno , pretežiti korisnici ove kategorije su umirovljenici   i ova skupina korisnika nije dovoljno tehnološki kompetentna da bi se snašla u kompliciranom tehnološkom okruženju. 
+Sa strane zaposlenika Gradskih autobusa Varaždin nije potrebna jednaka mjera sigurnosti kod kompliciranog izgleda softvera , no i dalje to većinski neće biti informatički stručnjaci pa se treba držati određenih granica . 
 
-### 4.2. Upotrebljivost softvera
+### 4.2. Nefunkcionalni zahtjev 2
+Nefunkcionalni zahtjev 2
+	Korisnici će  imati opciju filtriranja prijevoza prema cijenu , trajanju prijevoza , ocjeni prijevoza te drugim stavkama koje će  u slučaju potrebe biti dodani u budućnosti .
+Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera , jer će korisnik uz pomoć ove funkcionalnosti brže i uz manje truda stići do željenog rezultata. 
+
 
 ### 4.3. Performanse softvera
 
