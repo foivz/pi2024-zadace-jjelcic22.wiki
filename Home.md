@@ -32,6 +32,7 @@ Glavne funkcije proizvoda bi bile :
 * Online kupnja karata – biti će omogućena beskontaktna kupnja karata putem aplikacije , što će znatno olakšati posao i korisniku i izdavaču
 * Praćenje lokacije vozila – prikaz trenutne lokacije svakog pojedinog vozila Gradskih autobusa Varaždin
 * Definiranje autobusnih stanica i voznog reda – uspostavljanje preciznih i jasnih lokacija na kojima bi putnici ulazili i izlazili iz autobusa te rasporeda budućih prijevoza
+* Očitavanje karte na ulazu u autobus - na ulazu u bus će biti postavljeni čitači preko kojih će putnici moći skenirati svoju kartu
 * Recenzije usluga – korisnici će imati mogućnost ostavljanja recenzije nakon svake vožnje
 * Samostalno očitavanje karte na ulazu – korisnici će samostalno morati očitati karte na ulazu u autobus
 * Registracija i prijava u sustav – korisnik će biti obavezan izvršiti registraciju kako bi pristupio sustavu ili prijavu , ako je već registriran .
@@ -48,6 +49,7 @@ Softversko rješenje ne smije imati previše neosnovnih funkcionalnosti iz samog
 Broj putnika u autobusu ne mora uvijek biti u potpunosti točan jer se može dogoditi da netko nije u mogućnosti očitati svoju kartu ( čitači na ulazim su blokirani ili je kod na karti neispravan ) ili jednostavno korisnik može zaboraviti skenirati kartu na ulazu. 
 Također uvijek se može dogoditi da se u autobusu nalaze putnici koji nisu kupili kartu .
 Ne postoji savršen način kako navesti sve korisnike da zabilježe svoje prisustvo u autobusu.
+Naknadno , tehnikom koju ćemo koristiti nije moguće savršeno predvidjeti u kojem trenutku će određeni korisnik napustiti autobus.
 
 ### 2.5. Pretpostavke i ovisnosti
 Neke od pretpostavki na kojima se temelji ovaj sustav jesu da će putnici predbilježavati svoju prisutnost , to jest skenirati svoju kartu na ulazu . U početku je to nemoguće za očekivati u velikoj mjeri ,  no s vremenom i s poticajima kako što bi na primjer bili „Za svaku petnaestu pribilježenu prisutnost u busu  dobivaš besplatnu vožnju“ postoji dobra mogućnost da bi se predbilježivanje prisustva na vožnjama znatno povećalo , također povremene patrole nebi bile loša ideja.
@@ -84,9 +86,23 @@ Način   provjere | Korisnik će kako bi pristupio digitalnom prikazu  autobusni
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
 
-
+Identifikator |FZ4
+-- | --
+Zahtjev | Sustav će omogućiti skeniranje karte na ulazu u autobus
+Obrazloženje | Realizacijom ovog zahtjeva će se uvelike uštediti vrijeme i smanjiti svakodnevni teret vozača autobusa , trajanje vozova će se znatno smanjiti te će se samo poslovanje poduzeća modernizirati .
+Način   provjere | Nakon što putnik kupi svoju kartu , na ulazu u autobus će očitati svoju kartu i samim time zabilježiti svoje prisustvo na istom prijevozu.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
 
 Identifikator |FZ5
+-- | --
+Zahtjev | Sustav će omogućiti praćenje stanja putnika
+Obrazloženje | Poznat broj putnika je od koristi i klijentu i poduzeću , klijentu jer može znati jel ima prostora u autobusu i hoće li uhvatit sjedeće mjesto na primjer , a poduzeću zbog analitičkih podataka i brojnih drugi razloga.
+Način   provjere | Samim skeniranjem karte na ulazu , korisnik će biti zabilježen u sustav kao putnik u autobusu , te će se smatrati da je izašao nakon određenog perioda , o trajanju tog vremenskog perioda će biti potrebno dodatno savjetovanje sa zaposlenicima Gradskih autobusa Varaždin.
+Prioritet   [1-5] | 3
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+
+Identifikator |FZ6
 -- | --
 Zahtjev | Sustav će omogućiti praćenje trenutne lokacije pojedinog autobusa
 Obrazloženje |Iz sigurnosnih i logističkih razloga potrebno je znati gdje se  svaki od autobusa u pojedinom trenutku nalazi , iz razloga  kao što su na primjer određeni zastoj koji može biti spriječen dojavom vozaču i samim time izbjegavanje duljeg kašnjenja u voznom redu. Ova značajka je također jako bitna iz razloga što je trenutno stanje vozila u voznom parku poduzeća jako bitna informacija jer ako nema slobodnog mjesta , autobus koji dolazi neće imati prostor za iskrcavanje putnika .Korisnici tipa klijent će također biti u mogućnosti koristiti ovu funkcionalnost , kako bi u slučaju kašnjenje prijevoza bili opskrbljeni informacijom o njegovoj trenutnoj lokaciji.
