@@ -27,8 +27,6 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Zaduženi pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi.
 Neki od protokola koji će biti korišteni putem MAVZ-a su  3D Secure protokol (kod online plaćanja ) , te će također postojati korisnička služba koja će se baviti problemima novih korisnika koji još nisu naučili koristiti aplikaciju. Korisnička služba će se sastojati od zaposlenika koji će proći temeljitu obuku za tu ulogu. 
 ### 2.2. Funkcije proizvoda
-
-### 2.3. Karakteristike korisnika
 Glavne funkcije proizvoda bi bile :
 * Pregled voznog reda – korisnici će biti u mogućnosti preko MAVZ aplikacije vidjeti vozni red čak tjednima ( u budućnosti i mjesecima ) unaprijed 
 * Online kupnja karata – biti će omogućena beskontaktna kupnja karata putem aplikacije , što će znatno olakšati posao i korisniku i izdavaču
@@ -38,6 +36,11 @@ Glavne funkcije proizvoda bi bile :
 * Recenzije usluga – korisnici će imati mogućnost ostavljanja recenzije nakon svake vožnje
 * Samostalno očitavanje karte na ulazu – korisnici će samostalno morati očitati karte na ulazu u autobus
 * Registracija i prijava u sustav – korisnik će biti obavezan izvršiti registraciju kako bi pristupio sustavu ili prijavu , ako je već registriran .
+### 2.3. Karakteristike korisnika
+Pretežiti korisnici ovog sustava iz kategorije klijent će biti starije dobi , to jest umirovljenici ,  te će oni ujedno biti i najteži za zadovoljit iz razloga što je potrebno obratiti pažnju na to  da sama aplikacija preko koje će korisnici pristupati sustavu ne bude prekomplicirana za njih . Pregled voznog reda , kupnja , otkazivanje karte i sve ostale funkcionalnosti će morati biti dosta pojednostavljeni i temeljito , ali ne i prekomplicirano objašnjeni prilikom korištenja sustava . 
+Ostali korisnici iz ove kategorije  kao što su srednjoškolci , studenti , mladi i ljudi srednje životne dobi su većinom svi tehnološki osvješteniji te neće biti potrebe obraćati previše pozornosti na to oce li biti komplicirana uporaba s njihove strane . 
+Zaposlenici Gradskih autobusa Varaždin će imati malo drugačiji pristup sustavu od korisnika kategorije mušterija . Oni će imati mogućnost uređivanja i kreiranja novog sadržaja .
+
 
 ### 2.4. Ograničenja
 Softversko rješenje ne smije imati previše neosnovnih funkcionalnosti iz samog razloga što će njegovi pretežiti korisnici kategorije klijenta biti starije demografije , te takvi korisnici većinom preferiraju jednostavnost i lako snalažljivost . 
