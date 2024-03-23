@@ -24,13 +24,13 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 ## 2. Općeniti opis
 
 ### 2.1. Perspektiva proizvoda
-MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Zaduženi pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi.
+MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Zaduženi pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi. Broj putnika će se bilježiti kroz aplikaciju i očitavanjem karte na ulazu u autobus.
 Neki od protokola koji će biti korišteni putem MAVZ-a su  3D Secure protokol (kod online plaćanja ) , te će također postojati korisnička služba koja će se baviti problemima novih korisnika koji još nisu naučili koristiti aplikaciju. Korisnička služba će se sastojati od zaposlenika koji će proći temeljitu obuku za tu ulogu. 
 ### 2.2. Funkcije proizvoda
 Glavne funkcije proizvoda bi bile :
 * Pregled voznog reda – korisnici će biti u mogućnosti preko MAVZ aplikacije vidjeti vozni red čak tjednima ( u budućnosti i mjesecima ) unaprijed 
 * Online kupnja karata – biti će omogućena beskontaktna kupnja karata putem aplikacije , što će znatno olakšati posao i korisniku i izdavaču
-* Praćenje stanja putnika u autobusu preko prijave u aplikaciji – putnici će preko aplikacije sustavu dati informaciju o tome jesu li ušli u autobus i kada su izaći
+* Praćenje stanja putnika u autobusu preko prijave u aplikaciji ili očitavanjem karte na ulazu – putnici će preko aplikacije sustavu dati informaciju o tome jesu li ušli u autobus i kada su izaći
 * Praćenje lokacije vozila – prikaz trenutne lokacije svakog pojedinog vozila Gradskih autobusa Varaždin
 * Definiranje autobusnih stanica i voznog reda – uspostavljanje preciznih i jasnih lokacija na kojima bi putnici ulazili i izlazili iz autobusa te rasporeda budućih prijevoza
 * Recenzije usluga – korisnici će imati mogućnost ostavljanja recenzije nakon svake vožnje
@@ -46,8 +46,9 @@ Zaposlenici Gradskih autobusa Varaždin će imati malo drugačiji pristup sustav
 
 ### 2.4. Ograničenja
 Softversko rješenje ne smije imati previše neosnovnih funkcionalnosti iz samog razloga što će njegovi pretežiti korisnici kategorije klijenta biti starije demografije , te takvi korisnici većinom preferiraju jednostavnost i lako snalažljivost . 
-Broj putnika u autobusu ne mora uvijek biti u potpunosti točan jer se može dogoditi da netko nije u mogućnosti pribilježiti svoje prisustvo ili jednostavno korisnik može zaboraviti odgovoriti na upit .
+Broj putnika u autobusu ne mora uvijek biti u potpunosti točan jer se može dogoditi da netko nije u mogućnosti pribilježiti svoje prisustvo ili jednostavno korisnik može zaboraviti odgovoriti na upit ili skenirati kartu na ulazu. 
 Također uvijek se može dogoditi da se u autobusu nalaze putnici koji nisu kupili kartu,  te njih sustav neće biti u mogućnosti zabilježiti.
+Ne postoji savršen način kako navesti sve korisnike da zabilježe svoje prisustvo u autobusu.
 
 ### 2.5. Pretpostavke i ovisnosti
 Neke od pretpostavki na kojima se temelji ovaj sustav jesu da će korisnik koji je kupio kartu na kiosku sjesti u prijevoz za koji je kupio kartu te će ga sustav automatski pribilježiti kao putnika koji je u autobusu od polazišta do odredišta koji su navedeni na karti. 
@@ -68,6 +69,24 @@ Obrazloženje | Registracija će biti potrebna kako bi korisnici napravili koris
 Način   provjere | Pri prvom ulasku u aplikaciju sustava od korisnika će biti zatražena registracija kako bi nastavio dalje. Također svaki idući put će biti potrebna samo prijava. Ova funkcija je potrebna iz brojnih razloga kao što su spremanje korisnički podataka ( što će olakšati online kupnju karte ) , također je potrebna kako bi sustav moga razlikovati običnog klijenta i administratora ( zaposlenik Gradskog autobusi Varaždin ) .
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+
+Identifikator |FZ2
+-- | --
+Zahtjev | Sustav će omogućiti kupnju karata online
+Obrazloženje | Realizacijom ovog zahtjeva će se uvelike uštediti vrijeme i smanjiti svakodnevni teret vozača autobusa , trajanje vozova će se znatno smanjiti te će se samo poslovanje poduzeća modernizirati .
+Način   provjere | Korisnik će jednostavno sustavu preko mobilne ili web aplikacije , odabrati željeni prijevoz i pritisnuti gumb na kojemu piše "Kupi kartu". Nakon toga korisnik unosi podatke o načinu plaćanja i nakon što su oni verificirani i kupnja je potvrđena , korisnik će unutar aplikacije dobiti potvrdu o kupnji karte.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+
+Identifikator |FZ3
+-- | --
+Zahtjev | Sustav će omogućiti pregled voznog reda
+Obrazloženje | Jedna od glavni žalbi klijenata koji korisne prijevoze Gradskih autobusa Varaždin jest kako prikaz autobusni linija i voznog reda nije jasno vidljiv te će digitalni prikaz unutar aplikacije poboljšati korisničko iskustvo svakog od tih klijenata.
+Način   provjere | Korisnik će kako bi pristupio digitalnom prikazu  autobusni linija  u nekoliko koraka u sekciji vozni red odabrati opciju prikaži vozni red. Na taj način će imati jasno vidljiv pristup potrebnim informacijama kao što su vrijeme polaska , prikaz autobusnih linija i peron na kojemu će se ukrcati na željeni prijevoz.
+Prioritet   [1-5] | 1
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
+
+
 
 Identifikator |FZ5
 -- | --
@@ -90,14 +109,6 @@ Nefunkcionalni zahtjev 2
 	Korisnici će  imati opciju filtriranja prijevoza prema cijenu , trajanju prijevoza , ocjeni prijevoza te drugim stavkama koje će  u slučaju potrebe biti dodani u budućnosti .
 Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera , jer će korisnik uz pomoć ove funkcionalnosti brže i uz manje truda stići do željenog rezultata. 
 
-
-### 4.3. Performanse softvera
-
-### 4.4. Izvođenje softvera i okruženje
-
-### 4.5. Sigurnost i privatnost
-
-### 4.6. Ostalo
 
 ## 5. Skice zaslona
 
