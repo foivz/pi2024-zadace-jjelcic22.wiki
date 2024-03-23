@@ -14,6 +14,9 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 * ZET -  Zagrebački električni tramvaj
 
 ### 1.4. Reference
+* Predložak temeljen na IEEE 830-1998 dokumentu
+* Dokument „Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika“
+* Dokument Analiza i specifikacija zahtjeva - Smjernice za pisanje zahtjeva
 
 ### 1.5. Struktura dokumenta
 
@@ -21,10 +24,20 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 ## 2. Općeniti opis
 
 ### 2.1. Perspektiva proizvoda
-
+MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Zaduženi pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi.
+Neki od protokola koji će biti korišteni putem MAVZ-a su  3D Secure protokol (kod online plaćanja ) , te će također postojati korisnička služba koja će se baviti problemima novih korisnika koji još nisu naučili koristiti aplikaciju. Korisnička služba će se sastojati od zaposlenika koji će proći temeljitu obuku za tu ulogu. 
 ### 2.2. Funkcije proizvoda
 
 ### 2.3. Karakteristike korisnika
+Glavne funkcije proizvoda bi bile :
+* Pregled voznog reda – korisnici će biti u mogućnosti preko MAVZ aplikacije vidjeti vozni red čak tjednima ( u budućnosti i mjesecima ) unaprijed 
+* Online kupnja karata – biti će omogućena beskontaktna kupnja karata putem aplikacije , što će znatno olakšati posao i korisniku i izdavaču
+* Praćenje stanja putnika u autobusu preko prijave u aplikaciji – putnici će preko aplikacije sustavu dati informaciju o tome jesu li ušli u autobus i kada su izaći
+* Praćenje lokacije vozila – prikaz trenutne lokacije svakog pojedinog vozila Gradskih autobusa Varaždin
+* Definiranje autobusnih stanica i voznog reda – uspostavljanje preciznih i jasnih lokacija na kojima bi putnici ulazili i izlazili iz autobusa te rasporeda budućih prijevoza
+* Recenzije usluga – korisnici će imati mogućnost ostavljanja recenzije nakon svake vožnje
+* Samostalno očitavanje karte na ulazu – korisnici će samostalno morati očitati karte na ulazu u autobus
+* Registracija i prijava u sustav – korisnik će biti obavezan izvršiti registraciju kako bi pristupio sustavu ili prijavu , ako je već registriran .
 
 ### 2.4. Ograničenja
 
