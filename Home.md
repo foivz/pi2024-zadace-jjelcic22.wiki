@@ -18,7 +18,7 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 * Predložak temeljen na IEEE 830-1998 dokumentu
 * Dokument „Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika“
 * Dokument Analiza i specifikacija zahtjeva - Smjernice za pisanje zahtjeva
-
+* Figma-(https://www.figma.com)
 ### 1.5. Struktura dokumenta
 U **drugom** poglavlju analiziramo perspektivu proizvoda i njegove funkcije, pružajući dublji uvid u korisnike softverskog rješenja i ističući druge faktore koji mogu utjecati na njega. Detaljno istražujemo domenu proizvoda, identificiramo potrebe prilagodbe, razmatramo pouzdanost sustava i predviđamo moguće događaje koji bi mogli utjecati na njega. Također, razmatramo pretpostavke koje mogu imati pozitivan ili negativan utjecaj na programsko rješenje.
 
