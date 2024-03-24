@@ -165,11 +165,13 @@ Pod jednako razvijen asociramo na to da će se taj zahtjev s vremenom razvijati 
 ## 4. Nefunkcionalni zahtjevi
 
 ### 4.1. Nefunkcionalni zahtjev 1 
+**NFZ-1 - Sustav neće biti prekompliciran za uporabu**
 Sa strane klijenta aplikacija samog sustava ne smije biti prekomplicirana za upotrebu , jer kao što je i ranije navedeno , pretežiti korisnici ove kategorije su umirovljenici   i ova skupina korisnika nije dovoljno tehnološki kompetentna da bi se snašla u kompliciranom tehnološkom okruženju. 
 Sa strane zaposlenika Gradskih autobusa Varaždin nije potrebna jednaka mjera sigurnosti kod kompliciranog izgleda softvera , no i dalje to većinski neće biti informatički stručnjaci pa se treba držati određenih granica . 
 
 ### 4.2. Nefunkcionalni zahtjev 2
 Nefunkcionalni zahtjev 2
+**NFZ-2 - Sustav će omogućiti filtriranje sadržaja**
 	Korisnici će  imati opciju filtriranja prijevoza prema cijenu , trajanju prijevoza , ocjeni prijevoza te drugim stavkama koje će  u slučaju potrebe biti dodani u budućnosti .
 Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera , jer će korisnik uz pomoć ove funkcionalnosti brže i uz manje truda stići do željenog rezultata. 
 
