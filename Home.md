@@ -66,7 +66,7 @@ Sustav će ovisiti o vozačima koji će biti zaduženi za bilježenje neočekiva
 Radnici poduzeća koji su zaduženi za održavanje vozni redova će u slučaju trajnih promjena u voznom redu morati promijeniti vozove koji su postavljeni na automatsko postavljane ( većinom svi prijevozi  )  ili u slučaju ukidanja određene linije ili voza . 
 
 ### 2.6. Ostalo
-
+Nema potrebe za elaboracijom dodatnih aspekata
 
 ## 3. Funkcionalni zahtjevi
 
