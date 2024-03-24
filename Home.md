@@ -135,6 +135,15 @@ Način   provjere | Sustav će bilježiti i ažurirati podatke na dnevnoj bazi, 
 Prioritet   [1-5] |2
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
+Identifikator |FZ10
+-- | --
+Zahtjev | Sustav će omogućiti izradu izvještaja
+Obrazloženje | 
+Način   provjere | Korisnik tipa zaposlenik će imati opciju izrade izvještaja tako što će odabrati koje podatke žele i kada su zadovoljni odabranim podacima pritisnu gumb "Izradi izvještaj".
+Prioritet   [1-5] |2
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
+
+
 ### 3.1. Dinamika realizacije zahtjeva
 
 
