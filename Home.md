@@ -73,7 +73,7 @@ Radnici poduzeća koji su zaduženi za održavanje vozni redova će u slučaju t
 
 Identifikator |FZ1
 -- | --
-Zahtjev | Sustav će omogućiti registraciju i prijava u sustav
+Zahtjev | Sustav će omogućiti registraciju i prijavu u sustav
 Obrazloženje | Registracija će biti potrebna kako bi korisnici napravili korisnički račun jer bez njega korištenje sustava nije moguće. Registracija će biti potrebna samo u slučaju ako korisnik već nije u posjedovanju napravljenog računa. Nakon prve registracije će biti potrebna prijava na korisnički račun kako bi se mogla koristiti aplikacija samog sustava. 
 Način   provjere | Pri prvom ulasku u aplikaciju sustava od korisnika će biti zatražena registracija kako bi nastavio dalje. Također svaki idući put će biti potrebna samo prijava. Ova funkcija je potrebna iz brojnih razloga kao što su spremanje korisnički podataka ( što će olakšati online kupnju karte ) , također je potrebna kako bi sustav moga razlikovati običnog klijenta i administratora ( zaposlenik Gradskog autobusi Varaždin ) .
 Prioritet   [1-5] | 1
