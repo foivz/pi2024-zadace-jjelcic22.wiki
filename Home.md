@@ -145,7 +145,14 @@ Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
 
 
 ### 3.1. Dinamika realizacije zahtjeva
+Izrada funkcionalnih zahtjeva će se odvijati prema prioritetima te samim time oni zahtjevi koji imaju  veći prioritet će imati više uloženog vremena. Zahtjevi većeg prioriteta bi bili:
+* Registracija i prijava u sustav
+* Online kupnja karata
+* Definiranje voznog reda i autobusnih stanica
+* Očitavanje karte na ulazu
 
+Iako postoje zahtjevi različitih prioriteta, nijedan zahtjev neće biti izostavljen iz početne verzije MAVZ-a. Svaki zahtjev će biti obrađen i izrađen, no svaki zahtjev neće biti jednako razvijen. 
+Pod jednako razvijen asociramo na to da će se taj zahtjev s vremenom razvijati i mijenjati po potrebi. Razlog tomu jest manjak informacija potrebnih za optimalni dizajn zahtjev te ostavljanje mogućnosti mijenjanja specifikacija zahtjeva u slučaju nesporazuma ili poteškoća s korištenjem.
 
 ## 4. Nefunkcionalni zahtjevi
 
