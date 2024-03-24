@@ -179,31 +179,31 @@ Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera ,
 ## 5. Skice zaslona
 ### 5.1.Skica prijave
 
-![Screenshot 2024-03-24 100750](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/66670c67-b386-4434-8b53-b58f6cc5ed8d)
+![Skica prijave](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20100750.png)
 
 ### 5.2.Skica online kupnje karte
-![Screenshot 2024-03-24 102145](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/1f6811b2-d8e6-4cc8-b217-a83cb9276644)
+![Skica online kupnje karte](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20102145.png)
 
 ### 5.3.Skica rasporeda prijevoza
-![Screenshot 2024-03-24 162712](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/ef09def3-2a3d-4bb7-ae7d-9a74733842a8)
+![Skica rasporeda prijevoza](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20162712.png)
 
 ### 5.4.Skica praćenje stanja putnika
 
-![Screenshot 2024-03-24 163616](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/276d85e3-315e-40bf-b7f3-041be322eed5)
+![Skica praćenje stanja putnika](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20163616.png)
 
 ### 5.5.Skica praćenje lokacije autobusa
-![Screenshot 2024-03-24 164308](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/9fff8aa8-6231-4cfe-b442-b58dfcbf5791)
+![Skica praćenje lokacije autobusa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20164308.png)
 
 ### 5.6.Skica definiranja voznog reda
 
-![Screenshot 2024-03-24 164637](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/2948982b-9b37-412c-9b97-791186b10894)
+![Skica definiranja voznog reda](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20164637.png)
 
 ### 5.7.Skica korisničke recenzije
-![Screenshot 2024-03-24 165103](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/676426be-bfaa-4c77-aa60-b1e6462b423b)
+![Skica korisničke recenzije](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20165103.png)
 
  ### 5.8. Skica izrade izvještaja
-![image](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/f7824bfa-a369-4b0a-bb95-70788cfd6b5f)
+![Skica izrade izvještaja](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20165936.png)
 
  ### 5.9. Skica prikaza statističkih podataka
 
-![image](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/cbb6b7ce-0548-4923-ad10-de878b29a85b)
+![Skica prikaza statističkih podataka](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20170810.png)
