@@ -1,4 +1,4 @@
-# Specifikacija softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika
+
 
 
 ## 1. Uvod
@@ -161,5 +161,5 @@ Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera ,
 
 ## 5. Skice zaslona
 ### 5.1.Skica prijave
-
+![Skica prijave]("C:\Users\38597\Desktop\New folder\Screenshot 2024-03-24 100750.png")# Specifikacija softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika
 
