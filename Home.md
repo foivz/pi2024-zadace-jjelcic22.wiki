@@ -75,7 +75,7 @@ Identifikator |FZ2
 -- | --
 Zahtjev | Sustav će omogućiti kupnju karata online
 Obrazloženje | Realizacijom ovog zahtjeva će se uvelike uštediti vrijeme i smanjiti svakodnevni teret vozača autobusa , trajanje vozova će se znatno smanjiti te će se samo poslovanje poduzeća modernizirati .
-Način   provjere | Korisnik će jednostavno sustavu preko mobilne ili web aplikacije , odabrati željeni prijevoz i pritisnuti gumb na kojemu piše "Kupi kartu". Nakon toga korisnik unosi podatke o načinu plaćanja i nakon što su oni verificirani i kupnja je potvrđena , korisnik će unutar aplikacije dobiti potvrdu o kupnji karte.
+Način   provjere | Korisnik će jednostavno u sustavu preko mobilne ili web aplikacije , odabrati željeni prijevoz(liniju), vrstu karte(jednosmjerna ili dvosmjerna),(odabrati vrstu plaćanja) i pritisnuti gumb na kojemu piše "Kupi kartu". Nakon toga korisnik unosi podatke o odabranom načinu plaćanja i nakon što su oni verificirani i kupnja je potvrđena , korisnik će unutar aplikacije dobiti potvrdu o kupnji karte.
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
