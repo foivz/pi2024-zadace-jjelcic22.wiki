@@ -161,5 +161,6 @@ Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera ,
 
 ## 5. Skice zaslona
 ### 5.1.Skica prijave
-![Skica prijave]("C:\Users\38597\Desktop\New folder\Screenshot 2024-03-24 100750.png")# Specifikacija softverskih zahtjeva za sustav upravljanja gradskim prijevozom putnika
+
+![Screenshot 2024-03-24 100750](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/66670c67-b386-4434-8b53-b58f6cc5ed8d)
 
