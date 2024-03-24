@@ -20,7 +20,7 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 * Dokument Analiza i specifikacija zahtjeva - Smjernice za pisanje zahtjeva
 
 ### 1.5. Struktura dokumenta
-U** drugom** poglavlju analiziramo perspektivu proizvoda i njegove funkcije, pružajući dublji uvid u korisnike softverskog rješenja i ističući druge faktore koji mogu utjecati na njega. Detaljno istražujemo domenu proizvoda, identificiramo potrebe prilagodbe, razmatramo pouzdanost sustava i predviđamo moguće događaje koji bi mogli utjecati na njega. Također, razmatramo pretpostavke koje mogu imati pozitivan ili negativan utjecaj na programsko rješenje.
+U **drugom** poglavlju analiziramo perspektivu proizvoda i njegove funkcije, pružajući dublji uvid u korisnike softverskog rješenja i ističući druge faktore koji mogu utjecati na njega. Detaljno istražujemo domenu proizvoda, identificiramo potrebe prilagodbe, razmatramo pouzdanost sustava i predviđamo moguće događaje koji bi mogli utjecati na njega. Također, razmatramo pretpostavke koje mogu imati pozitivan ili negativan utjecaj na programsko rješenje.
 
 U **trećem** poglavlju detaljno razrađujemo funkcionalne zahtjeve, pružajući obrazloženje za svaki od njih, navodeći načine provjere ispunjenja tih zahtjeva te izvor informacija na kojima se temelje. Nadalje, opisujemo dinamiku realizacije zahtjeva postavljajući konkretne ciljeve za njihovu implementaciju.
 
