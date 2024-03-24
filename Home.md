@@ -37,8 +37,8 @@ Glavne funkcije proizvoda bi bile :
 * Recenzije usluga – korisnici će imati mogućnost ostavljanja recenzije nakon svake vožnje
 * Samostalno očitavanje karte na ulazu – korisnici će samostalno morati očitati karte na ulazu u autobus
 * Registracija i prijava u sustav – korisnik će biti obavezan izvršiti registraciju kako bi pristupio sustavu ili prijavu , ako je već registriran .
-* Izrada izvještaja - sustav će imati mogućnost ispisa izvještaja u kojemu mogu biti prikazani razni podaci kao što su prosječni broj putnika po liniji , ocjene određenog prijevoza i slično.
-* Prikaz statičkih podataka - sustav će se moći prikazati razne statičke podatke kako što su broj putnika u autobusu , broj prodanih karata , broj raspoloživih prijevoza i slično . 
+* Izrada izvještaja - sustav će imati mogućnost ispisa izvještaja u kojemu mogu biti prikazani razni podaci kao što su broj svi prijevozi jedne linije u zadnjih mjesec dana i slično.
+* Prikaz statističkih podataka - sustav će se moći prikazati razne statističke podatke kako što su prosječan broj putnika u autobusu , broj prodanih karata po danu  i slično . 
 ### 2.3. Karakteristike korisnika
 Pretežiti korisnici ovog sustava iz kategorije klijent će biti starije dobi , to jest umirovljenici ,  te će oni ujedno biti i najteži za zadovoljit iz razloga što je potrebno obratiti pažnju na to  da sama aplikacija preko koje će korisnici pristupati sustavu ne bude prekomplicirana za njih . Pregled voznog reda , kupnja , otkazivanje karte i sve ostale funkcionalnosti će morati biti dosta pojednostavljeni i temeljito , ali ne i prekomplicirano objašnjeni prilikom korištenja sustava . 
 Ostali korisnici iz ove kategorije  kao što su srednjoškolci , studenti , mladi i ljudi srednje životne dobi su većinom svi tehnološki osvješteniji te neće biti potrebe obraćati previše pozornosti na to oce li biti komplicirana uporaba s njihove strane . 
@@ -127,11 +127,11 @@ Način   provjere | Svaki korisnik aplikacije koji je registriran u sustav će i
 Prioritet   [1-5] |2
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
-Identifikator |FZ8
+Identifikator |FZ9
 -- | --
-Zahtjev | Sustav će omogućiti izradu izvještaja
-Obrazloženje | U dokumentu "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika" poduzeće je navelo kako im je u cilju saslušati žalbe svoji klijenata te na temelju njih poboljšati svoju uslugu. Recenzijom usluge putem aplikacije sustava će biti znatno lakse zaprimiti žalbe klijenata i samim time brže reagirati.
-Način   provjere | Svaki korisnik aplikacije koji je registriran u sustav će imati mogućnost , nakon što vožnja završi,   ocijeniti svoje iskustvo prilikom vožnje autobusom te uz ocjenu napisati i komentar po želji, ovim akcijama klijenti mogu izraziti svoje zadovoljstvo ili nezadovoljstvo , poduzeće može brže djelovati na situaciju.
+Zahtjev | Sustav će omogućiti prikaz statističkih podataka
+Obrazloženje | Uz pomoć brojnih statističkih podataka poslovno planiranje će biti olakšano, isplativost pojedinih odluka će biti jasnija te ovi podaci mogu dovesti do mnogih promjena unutar poduzeća. Glavni statistički podaci koje će poduzeće vjerojatno koristiti će biti prosječan broj putnika u određenom vremenu dana na određenoj liniji jer će na taj način se moći bolje pripremiti za gužve, bolje organizirati pauze te ukinuti nepotrebne prijevoze.
+Način   provjere | Sustav će bilježiti i ažurirati podatke na dnevnoj bazi, svi podaci se spremaju u bazu podataka samog sustava. Korisnici tipa zaposlenik će imati pristup ovim podacima pod sekcijom "Statistički podaci" u aplikaciji sustava. Također će postojati mogućnost  prikaza na zaslon te ispisa na papir.
 Prioritet   [1-5] |2
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
