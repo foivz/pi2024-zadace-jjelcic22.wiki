@@ -1,6 +1,6 @@
 # 1. [Uvod](https://github.com/foivz/pi2024-zadace-jjelcic22/wiki#1-uvod)
 
-1.1. [Svrha](hhttps://github.com/foivz/pi2024-zadace-jjelcic22/wiki#11-svrha)
+1.1. [Svrha](https://github.com/foivz/pi2024-zadace-jjelcic22/wiki#11-svrha)
 
 1.2. [Opseg](https://github.com/foivz/pi2024-zadace-jjelcic22/wiki#12-opseg)
 
