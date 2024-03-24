@@ -138,7 +138,7 @@ Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
 Identifikator |FZ10
 -- | --
 Zahtjev | Sustav će omogućiti izradu izvještaja
-Obrazloženje | 
+Obrazloženje | Pomoću ove akcije, zaposlenici će izrada izvještaja biti uvelike olakšana jer ručno izdvajanje i spajanje podataka troši previše vremena koje može biti ušteđeno i potrošeno na druge poslove.
 Način   provjere | Korisnik tipa zaposlenik će imati opciju izrade izvještaja tako što će odabrati koje podatke žele i kada su zadovoljni odabranim podacima pritisnu gumb "Izradi izvještaj".
 Prioritet   [1-5] |2
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
