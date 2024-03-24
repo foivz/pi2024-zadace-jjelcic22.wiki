@@ -89,7 +89,7 @@ Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
 
 Identifikator |FZ4
 -- | --
-Zahtjev | Sustav će omogućiti skeniranje karte na ulazu u autobus
+Zahtjev | Sustav će omogućiti očitavanje karte na ulazu u autobus
 Obrazloženje | Realizacijom ovog zahtjeva će se uvelike uštediti vrijeme i smanjiti svakodnevni teret vozača autobusa , trajanje vozova će se znatno smanjiti te će se samo poslovanje poduzeća modernizirati .
 Način   provjere | Nakon što putnik kupi svoju kartu , na ulazu u autobus će očitati svoju kartu i samim time zabilježiti svoje prisustvo na istom prijevozu.
 Prioritet   [1-5] | 1
@@ -164,6 +164,6 @@ Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera ,
 
 ![Screenshot 2024-03-24 100750](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/66670c67-b386-4434-8b53-b58f6cc5ed8d)
 
-### 5.2.Skica online kupnje
+### 5.2.Skica online kupnje karte
 ![Screenshot 2024-03-24 102145](https://github.com/foivz/pi2024-zadace-jjelcic22/assets/134645607/1f6811b2-d8e6-4cc8-b217-a83cb9276644)
 
