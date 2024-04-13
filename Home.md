@@ -36,6 +36,7 @@ U **petom** poglavlju prikazane su skice koje grubo prikazuju mogući izgled sus
 
 ### 2.1. Perspektiva proizvoda
 MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Određeni pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi. Broj putnika će se bilježiti  očitavanjem karte na ulazu u autobus.
+U svaki autobus će viti ugrađeni GPS uređaji koji će se koristiti kako bi se u svakom trenutku znala lokacija pojedinog autobusa , također na svakoj stanici će biti ugrađen pametni kiosk na kojem će se odvijati cijela interakcija klijenta i sustava.
 Neki od protokola koji će biti korišteni putem MAVZ-a su  3D Secure protokol (kod online plaćanja ) , te će također postojati korisnička služba koja će se baviti problemima novih korisnika koji još nisu naučili koristiti aplikaciju. Korisnička služba će se sastojati od zaposlenika koji će proći temeljitu obuku za tu ulogu. 
 ### 2.2. Funkcije proizvoda
 Glavne funkcije proizvoda bi bile :
