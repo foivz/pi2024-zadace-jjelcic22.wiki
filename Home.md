@@ -7,13 +7,14 @@
 ### 1.1. Svrha
 Ovaj dokument predstavlja specifikaciju softverskih zahtjeva koje zahtijevaju Gradski autobusi Varaždin za željeni sustav koji će biti korišten u svrhu svakodnevnog autobusnog prijevoza. Dokument je namijenjen vodećem odboru Gradskih autobusa Varaždin kao moguće rješenje za njihov zahtjev o novom sustavu koji im je potreban.
 ### 1.2. Opseg
-Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će navedeno rješenje služiti kako bi se lakše odvijala kupnja(od strane korisnika) , prodaja(od strane izdavatelja) , te kako bi korisniku bio olakšan način provjere vremena i cijena vozova . Najveće olakšanje koje će se osjetiti uz pomoć MAVZ-a jest velika ušteda vremena od strane korisnika i izdavatelja , korisnici neće morati čekati u redovima kako bi kupili karte te će imati pristup rasporedu svih prijevoza na vlastitom mobilnom uređaju(mobilna aplikacija) ili osobnom računalu(web aplikacija) , također se rješava problem loše vidljivosti autobusnih linija i voznog reda  i praćenje autobusnih prijevoza što uključuje okvirno vrijeme dolaska i odlaska sa stanice te vrijeme dolaska na željeno odredište . Minimiziranje kontakta vozača s putnicima je također jedna od beneficija koje će ovo rješenje donijeti zbog samostalnog skeniranja karata i online kupnje karata ili kupnje na kiosku , što će znatno smanjiti posao vozača i samim time ubrzati brojne druge aspekte putovanja autobusom.
+Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će navedeno rješenje služiti kako bi se lakše odvijala kupnja(od strane klijenata) , prodaja(od strane poduzeća) , te kako bi klijentima bio olakšan način provjere vremena i cijena vozova , a zaposlenicima sveukupno olakšan posao i ušteđeno vrijeme. Najveće olakšanje koje će se osjetiti uz pomoć MAVZ-a jest velika ušteda vremena od strane svih korisnika , klijenti neće morati čekati u redovima kako bi kupili karte te će imati pristup rasporedu svih prijevoza na pametnom kiosku koji će se nalaziti na autobusnim stanicama , također se rješava problem loše vidljivosti autobusnih linija i voznog reda  i praćenje autobusnih prijevoza što uključuje okvirno vrijeme dolaska i odlaska sa stanice te vrijeme dolaska na željeno odredište . Minimiziranje kontakta vozača s putnicima je također jedna od beneficija koje će ovo rješenje donijeti zbog samostalnog skeniranja karata i  kupnje na kiosku , što će znatno smanjiti posao vozača i samim time ubrzati brojne druge aspekte putovanja autobusom.
 ### 1.3. Definicije, akronimi i skraćenice
 * MAVZ – Moderni Autobusi Varaždin – softversko rješenje
 * Korisnik – svaki pojedinac koji će koristiti ovo rješenje za kupnju autobusnih karata te provjere voznog reda , te također pojedinci koji se bave održavanjem sustava kao što su na primjer zaposlenici Gradskih autobusa Varaždin
 * Izdavatelj – Gradski autobusi Varaždin
 * ZET -  Zagrebački električni tramvaj
 * Administrator - način pristupa u sustavu koji omogućuje dodavanje novog sadržaja i mijenjanje trenutnog
+*Kiosk- misli se na pametni kiosk koji je ustvari računalo koje će klijenti koristiti kako bi pristupili sustavu
 
 ### 1.4. Reference
 * Predložak temeljen na IEEE 830-1998 dokumentu
@@ -128,15 +129,8 @@ Način   provjere | Zaposlenici će u  aplikaciji sustava  u odjeljku za vozni r
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
-Identifikator |FZ8
--- | --
-Zahtjev | Sustav će omogućiti recenziju usluge
-Obrazloženje | U dokumentu "Korisnički zahtjevi za Sustav upravljanja gradskim prijevozom putnika" poduzeće je navelo kako im je u cilju saslušati žalbe svoji klijenata te na temelju njih poboljšati svoju uslugu. Recenzijom usluge putem aplikacije sustava će biti znatno lakse zaprimiti žalbe klijenata i samim time brže reagirati.
-Način   provjere | Svaki korisnik aplikacije koji je registriran u sustav će imati mogućnost , nakon što vožnja završi,   ocijeniti svoje iskustvo prilikom vožnje autobusom te uz ocjenu napisati i komentar po želji, ovim akcijama klijenti mogu izraziti svoje zadovoljstvo ili nezadovoljstvo , poduzeće može brže djelovati na situaciju.
-Prioritet   [1-5] |2
-Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
-Identifikator |FZ9
+Identifikator |FZ8
 -- | --
 Zahtjev | Sustav će omogućiti prikaz statističkih podataka
 Obrazloženje | Uz pomoć brojnih statističkih podataka poslovno planiranje će biti olakšano, isplativost pojedinih odluka će biti jasnija te ovi podaci mogu dovesti do mnogih promjena unutar poduzeća. Glavni statistički podaci koje će poduzeće vjerojatno koristiti će biti prosječan broj putnika u određenom vremenu dana na određenoj liniji jer će na taj način se moći bolje pripremiti za gužve, bolje organizirati pauze te ukinuti nepotrebne prijevoze.
@@ -144,7 +138,7 @@ Način   provjere | Sustav će bilježiti i ažurirati podatke na dnevnoj bazi, 
 Prioritet   [1-5] |2
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
-Identifikator |FZ10
+Identifikator |FZ9
 -- | --
 Zahtjev | Sustav će omogućiti izradu izvještaja
 Obrazloženje | Pomoću ove akcije, zaposlenici će izrada izvještaja biti uvelike olakšana jer ručno izdvajanje i spajanje podataka troši previše vremena koje može biti ušteđeno i potrošeno na druge poslove.
@@ -171,7 +165,6 @@ Sa strane klijenta aplikacija samog sustava ne smije biti prekomplicirana za upo
 Sa strane zaposlenika Gradskih autobusa Varaždin nije potrebna jednaka mjera sigurnosti kod kompliciranog izgleda softvera , no i dalje to većinski neće biti informatički stručnjaci pa se treba držati određenih granica . 
 
 ### 4.2. Nefunkcionalni zahtjev 2
-Nefunkcionalni zahtjev 2
 **NFZ-2 - Sustav će omogućiti filtriranje sadržaja**
 	Korisnici će  imati opciju filtriranja prijevoza prema cijenu , trajanju prijevoza , ocjeni prijevoza te drugim stavkama koje će  u slučaju potrebe biti dodani u budućnosti .
 Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera , jer će korisnik uz pomoć ove funkcionalnosti brže i uz manje truda stići do željenog rezultata. 
@@ -199,12 +192,9 @@ Ovaj zahtjev bi mogli svrstati u zahtjeve koji utječu na performansu softvera ,
 
 ![Skica definiranja voznog reda](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20164637.png)
 
-### 5.7.Skica korisničke recenzije
-![Skica korisničke recenzije](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20165103.png)
-
- ### 5.8. Skica izrade izvještaja
+ ### 5.7. Skica izrade izvještaja
 ![Skica izrade izvještaja](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20165936.png)
 
- ### 5.9. Skica prikaza statističkih podataka
+ ### 5.8. Skica prikaza statističkih podataka
 
 ![Skica prikaza statističkih podataka](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20170810.png)
