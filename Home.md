@@ -35,35 +35,35 @@ U **petom** poglavlju prikazane su skice koje grubo prikazuju mogući izgled sus
 ## 2. Općeniti opis
 
 ### 2.1. Perspektiva proizvoda
-MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Zaduženi pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi. Broj putnika će se bilježiti  očitavanjem karte na ulazu u autobus.
+MAVZ će biti relativno neovisno rješenje , imat će mnoge sličnosti sustava koji se koristi od strane ZET-a , no znatno manje kompleksan , s obzirom da je autobusni promet u Varaždinu manji nego tramvajski promet u Zagrebu. Određeni pojedinci poduzeća Gradskih autobusa Varaždin će biti zaduženi za postavljanje redovitih vozova u aplikaciju ,  te također za  priopćavanje svih neočekivanih ili iznenadnih promjena koje se tiču promjene voznog reda putem same aplikacije koja je unutar sustava . Softversko rješenje će koristiti bazu podataka iz kojih će se povlačiti stalni ( svakodnevni) vozovi , no nestandardni će se morati analogno unositi. Broj putnika će se bilježiti  očitavanjem karte na ulazu u autobus.
 Neki od protokola koji će biti korišteni putem MAVZ-a su  3D Secure protokol (kod online plaćanja ) , te će također postojati korisnička služba koja će se baviti problemima novih korisnika koji još nisu naučili koristiti aplikaciju. Korisnička služba će se sastojati od zaposlenika koji će proći temeljitu obuku za tu ulogu. 
 ### 2.2. Funkcije proizvoda
 Glavne funkcije proizvoda bi bile :
 * Pregled voznog reda – korisnici će biti u mogućnosti preko MAVZ aplikacije vidjeti vozni red čak tjednima ( u budućnosti i mjesecima ) unaprijed 
-* Online kupnja karata – biti će omogućena beskontaktna kupnja karata putem aplikacije , što će znatno olakšati posao i korisniku i izdavaču
+* Kupnja karata preko kioska – biti će omogućena beskontaktna kupnja karata putem aplikacije , što će znatno olakšati posao i korisniku i izdavaču
 * Praćenje lokacije vozila – prikaz trenutne lokacije svakog pojedinog vozila Gradskih autobusa Varaždin
-* Definiranje autobusnih stanica i voznog reda – uspostavljanje preciznih i jasnih lokacija na kojima bi putnici ulazili i izlazili iz autobusa te rasporeda budućih prijevoza
+* Definiranje autobusnih stanica  – uspostavljanje preciznih i jasnih lokacija na kojima bi putnici ulazili i izlazili iz autobusa 
+* Definiranje voznog reda - definiranje rasporeda budućih prijevoza
 * Očitavanje karte na ulazu u autobus - na ulazu u bus će biti postavljeni čitači preko kojih će putnici moći skenirati svoju kartu
-* Recenzije usluga – korisnici će imati mogućnost ostavljanja recenzije nakon svake vožnje
 * Samostalno očitavanje karte na ulazu – korisnici će samostalno morati očitati karte na ulazu u autobus
 * Registracija i prijava u sustav – korisnik će biti obavezan izvršiti registraciju kako bi pristupio sustavu ili prijavu , ako je već registriran .
 * Izrada izvještaja - sustav će imati mogućnost ispisa izvještaja u kojemu mogu biti prikazani razni podaci kao što su broj svi prijevozi jedne linije u zadnjih mjesec dana i slično.
 * Prikaz statističkih podataka - sustav će se moći prikazati razne statističke podatke kako što su prosječan broj putnika u autobusu , broj prodanih karata po danu  i slično . 
 ### 2.3. Karakteristike korisnika
-Pretežiti korisnici ovog sustava iz kategorije klijent će biti starije dobi , to jest umirovljenici ,  te će oni ujedno biti i najteži za zadovoljit iz razloga što je potrebno obratiti pažnju na to  da sama aplikacija preko koje će korisnici pristupati sustavu ne bude prekomplicirana za njih . Pregled voznog reda , kupnja , otkazivanje karte i sve ostale funkcionalnosti će morati biti dosta pojednostavljeni i temeljito , ali ne i prekomplicirano objašnjeni prilikom korištenja sustava . 
+Pretežiti korisnici ovog sustava iz kategorije klijent će biti starije dobi , to jest umirovljenici ,  te će oni ujedno biti i najteži za zadovoljit iz razloga što je potrebno obratiti pažnju na to  da sama aplikacija preko koje će ta kategorija korisnika pristupati sustavu ne bude prekomplicirana za njih . Pregled voznog reda , kupnja , otkazivanje karte i sve ostale funkcionalnosti će morati biti dosta pojednostavljeni i temeljito , ali ne i prekomplicirano objašnjeni prilikom korištenja sustava . 
 Ostali korisnici iz ove kategorije  kao što su srednjoškolci , studenti , mladi i ljudi srednje životne dobi su većinom svi tehnološki osvješteniji te neće biti potrebe obraćati previše pozornosti na to oce li biti komplicirana uporaba s njihove strane . 
-Zaposlenici Gradskih autobusa Varaždin će imati malo drugačiji pristup sustavu od korisnika kategorije mušterija . Oni će imati mogućnost uređivanja i kreiranja novog sadržaja .
+Zaposlenici Gradskih autobusa Varaždin će imati malo drugačiji pristup sustavu od korisnika kategorije mušterija . Oni će imati mogućnost uređivanja i kreiranja novog sadržaja te sredstvo preko kojeg će pristupati nije kiosk već uredsko računalo.
 
 
 ### 2.4. Ograničenja
-Softversko rješenje ne smije imati previše neosnovnih funkcionalnosti iz samog razloga što će njegovi pretežiti korisnici kategorije klijenta biti starije demografije , te takvi korisnici većinom preferiraju jednostavnost i lako snalažljivost . 
+Softversko rješenje ne smije imati previše neosnovnih funkcionalnosti iz samog razloga što će njegovi pretežiti korisnici kategorije klijent biti starije demografije , te takvi korisnici većinom preferiraju jednostavnost i lako snalažljivost . 
 Broj putnika u autobusu ne mora uvijek biti u potpunosti točan jer se može dogoditi da netko nije u mogućnosti očitati svoju kartu ( čitači na ulazim su blokirani ili je kod na karti neispravan ) ili jednostavno korisnik može zaboraviti skenirati kartu na ulazu. 
 Također uvijek se može dogoditi da se u autobusu nalaze putnici koji nisu kupili kartu .
 Ne postoji savršen način kako navesti sve korisnike da zabilježe svoje prisustvo u autobusu.
 Naknadno , tehnikom koju ćemo koristiti nije moguće savršeno predvidjeti u kojem trenutku će određeni korisnik napustiti autobus.
 
 ### 2.5. Pretpostavke i ovisnosti
-Neke od pretpostavki na kojima se temelji ovaj sustav jesu da će putnici predbilježavati svoju prisutnost , to jest skenirati svoju kartu na ulazu . U početku je to nemoguće za očekivati u velikoj mjeri ,  no s vremenom i s poticajima kako što bi na primjer bili „Za svaku petnaestu pribilježenu prisutnost u busu  dobivaš besplatnu vožnju“ postoji dobra mogućnost da bi se predbilježivanje prisustva na vožnjama znatno povećalo , također povremene patrole nebi bile loša ideja.
+Neke od pretpostavki na kojima se temelji ovaj sustav jesu da će putnici predbilježavati svoju prisutnost , to jest skenirati svoju kartu na ulazu . U početku je to nemoguće za očekivati u velikoj mjeri ,  no s vremenom i s poticajima kako što bi na primjer bili „Za svaku petnaestu pribilježenu prisutnost u busu  dobivaš besplatnu vožnju“ postoji dobra mogućnost da bi se predbilježivanje prisustva na vožnjama znatno povećalo , također povremene kontrole karata nebi bile loša ideja.
 Sustav će ovisiti o vozačima koji će biti zaduženi za bilježenje neočekivani smetnji koje mogu iskrsnuti i promijeniti vozni red za taj dan na primjer . 
 Radnici poduzeća koji su zaduženi za održavanje vozni redova će u slučaju trajnih promjena u voznom redu morati promijeniti vozove koji su postavljeni na automatsko postavljane ( većinom svi prijevozi  )  ili u slučaju ukidanja određene linije ili voza . 
 
