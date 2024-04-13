@@ -14,7 +14,7 @@ Softversko rješenje nosi naziv MAVZ (Moderni Autobusi Varaždin) , te će naved
 * Izdavatelj – Gradski autobusi Varaždin
 * ZET -  Zagrebački električni tramvaj
 * Administrator - način pristupa u sustavu koji omogućuje dodavanje novog sadržaja i mijenjanje trenutnog
-*Kiosk- misli se na pametni kiosk koji je ustvari računalo koje će klijenti koristiti kako bi pristupili sustavu
+* Kiosk- misli se na pametni kiosk koji je ustvari računalo koje će klijenti koristiti kako bi pristupili sustavu
 
 ### 1.4. Reference
 * Predložak temeljen na IEEE 830-1998 dokumentu
