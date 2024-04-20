@@ -132,9 +132,9 @@ Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom
 
 Identifikator |FZ8
 -- | --
-Zahtjev | Sustav će omogućiti definiranje autobusnih stanica i voznog reda
-Obrazloženje | Informacije kao što su stanica polaska određenog autobusa i informacije koje pruža vozni red su krucijalne kako bi poslovanje moglo funkcionirat, definiranje ovih pojmova je neizbježno. Izmjene podataka nakon početnog postavljana su naravno očekivane, te ako ne postoji način da se izmjene provedu čitav sustav će biti beskoristan.
-Način   provjere | Zaposlenici će u  aplikaciji sustava  u odjeljku za vozni red po već postavljenom formatu unositi podatke o prijevozima i samim time ispunjavati vozni red , na isti način će unositi podatke o stanicama. Izmjene će biti moguće na način da odaberu stavku koju žele izmijeniti te nakon izmjene pritisnuti gumb "Ažuriraj" kako bi spremili promjene.
+Zahtjev | Sustav će omogućiti definiranje  voznog reda
+Obrazloženje | Informacija kao što je  prikaz voznog reda je krucijalna kako bi poslovanje moglo funkcionirat, definiranje ovih pojmova je neizbježno. Izmjene podataka nakon početnog postavljana su naravno očekivane, te ako ne postoji način da se izmjene provedu čitav sustav će biti beskoristan.
+Način   provjere | Zaposlenici će u  aplikaciji sustava  u odjeljku za vozni red po već postavljenom formatu unositi podatke o prijevozima i samim time ispunjavati vozni red . Izmjene će biti moguće na način da odaberu stavku koju žele izmijeniti te nakon izmjene pritisnuti gumb "Ažuriraj" kako bi spremili promjene.
 Prioritet   [1-5] | 1
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
@@ -153,6 +153,14 @@ Zahtjev | Sustav će omogućiti izradu izvještaja
 Obrazloženje | Pomoću ove akcije, zaposlenici će izrada izvještaja biti uvelike olakšana jer ručno izdvajanje i spajanje podataka troši previše vremena koje može biti ušteđeno i potrošeno na druge poslove.
 Način   provjere | Korisnik tipa zaposlenik će imati opciju izrade izvještaja tako što će odabrati koje podatke žele i kada su zadovoljni odabranim podacima pritisnu gumb "Izradi izvještaj".
 Prioritet   [1-5] |2
+Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
+
+Identifikator |FZ11
+-- | --
+Zahtjev | Sustav će omogućiti definiranje  stanica
+Obrazloženje | Informacija kao što je stanica polaska određenog autobusa je krucijalna kako bi poslovanje moglo funkcionirat, definiranje ovih pojmova je neizbježno. Izmjene podataka nakon početnog postavljana su naravno očekivane, te ako ne postoji način da se izmjene provedu čitav sustav će biti beskoristan.
+Način   provjere | Zaposlenici će u  aplikaciji sustava  u odjeljku za autobusne stanice po već postavljenom formatu unositi podatke o prijevozima i stanicama . Izmjene će biti moguće na način da odaberu stavku koju žele izmijeniti te nakon izmjene pritisnuti gumb "Ažuriraj" kako bi spremili promjene.
+Prioritet   [1-5] | 1
 Izvor/Porijeklo | Korisnički zahtjevi za sustav upravljanja gradskim prijevozom putnika
 
 
