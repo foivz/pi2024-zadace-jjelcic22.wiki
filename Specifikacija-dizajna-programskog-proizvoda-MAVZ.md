@@ -7,7 +7,9 @@ U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Pr
 
 
 ### 2.2. Specifikacija slučaja korištenja - Unos i uklanjanje podataka iz voznog reda
+
 #### 2.2.1. Detaljna specifikacija - Unos i uklanjanje podataka iz voznog reda
+
 Naziv|Opis
 ------|--------- 
 Naziv| Unos i uklanjanje podataka iz voznog reda
@@ -24,7 +26,6 @@ Alternativni procesi|  (4') Korisnik uklanja podatke iz voznog reda<br/> (6') Po
 
 #### 2.2.2. Skice ekrana uključenih - Unos podataka o smještajnim jedinicama
 ![Skica ekrana](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20164637.png)
-2. Skica ekrana
 
 #### 2.2.3. Dijagram slijeda - Unos podataka o smještajnim jedinicama
 ![Dijagram slijeda](https://github.com/foivz/pi22-zadace-kprevisic20/blob/c54d115fdc711638aeb7e129f96429dd0da6cdbd/Documentation/SD1-Unos.png)
