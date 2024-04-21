@@ -19,8 +19,8 @@ Preduvjet| Korisnik je zaposlenik poduzeća Gradski autobusi Varaždin.
 Stanje sustava nakon uspješnog izvršenja| Podaci su pohranjeni i vidljivi u aplikaciji.
 Iznimke| Unos podataka koji se preklapaju s drugim vozovima.
 Stanje sustava nakon pojave iznimke| Sustav šalje poruku o grešci i podaci nisu pohranjeni
-Standardni proces| (1) Korisnik se prijavljuje u sustav <br/> (2) Sustav verificira prijavu <br/> (3) Sustav šalje formu za unos u vozni red <br/> (4) Korisnik unosi podatke u formu voznog reda <br/> (5)Sustav ažurira bazu podatak<br/> (6) Podaci su pohranjeni i vidljivi u sustavu<br/> (7) Sustav šalje poruku o uspješnosti unosa<br/> (8) Sustav konstantno ažurira podatke u bazi <br>
-Alternativni procesi|   (6') Podaci nisu pohranjeni<br/> (7')Sustav šalje poruku o neuspješnosti unosa <br>
+Standardni proces| (1) Korisnik se prijavljuje u sustav <br/> (2) Sustav verificira prijavu <br/> (3) Sustav šalje formu za unos u vozni red <br/> (4) Korisnik unosi podatke u formu voznog reda <br/> (5)Sustav ažurira bazu podatak<br/> (6) Podaci su pohranjeni i vidljivi u sustavu<br/> (7) Sustav šalje poruku o uspješnosti unosa<br/> (8) Sustav konstantno ažurira podatke u bazi <br/>
+Alternativni procesi|   (6') Podaci nisu pohranjeni<br/> (7')Sustav šalje poruku o neuspješnosti unosa <br/>
 
 
 #### 2.2.2. Skice ekrana uključenih - Unos podataka u vozni red
