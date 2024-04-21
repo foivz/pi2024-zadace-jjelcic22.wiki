@@ -1,29 +1,29 @@
 
 ## 2.1. Opis slučajeva korištenja
-![Dijagram slučajeva korištenja](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/glavniuse.png)
+![Dijagram slučajeva korištenja](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/glavniuse3.png)
 1.Dijagram slučajeva korištenja
 
-U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Unos rezervacije" i "Prikaz izračunate cijene smještajne jedinice" imamo vezu `<<include>>` jer se izračunata cijena može samo prikazati nakon unosa rezervacije. Također između "Unosa podataka o smještajnim jedinicama" i "Promjena podataka o smještajnim jedinicama", "Definiranje stavki cjenika smještajnih jedinica", "Pretraživanje slobodnih smještajnih jedinica" imamo veze `<<include>>` jer podatke smještajnih jedinica ne možemo promijeniti, pretraživati i definirati za njih cijene sve dok nisu prvo uneseni.
+U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Prijave" i "Registracije" imamo vezu `<<include>>` jer da bi se korisnik mogao prijaviti mora biti registriran. Također između "Očitavanje karte" i "Kupnja karte" jer da bi se karta očitala mora se prvo kupiti, "Definiranje voznog reda" i "Definiranje stanica" kako bi se mogao red definirati moramo imati prethodno definirane stanice.
 
 
-### 2.2. Specifikacija slučaja korištenja - Unos podataka o smještajnim jedinicama
-#### 2.2.1. Detaljna specifikacija - Unos podataka o smještajnim jedinicama
+### 2.2. Specifikacija slučaja korištenja - Unos i uklanjanje podataka iz voznog reda
+#### 2.2.1. Detaljna specifikacija - Unos i uklanjanje podataka iz voznog reda
 Naziv|Opis
 ------|--------- 
-Naziv| Unos podataka o smještajnim jedinicama
-Kratki opis| Vlasnici smještaja trebaju moći samostalno unositi nove podatke o vrsti smještaja i broju smještajnih jedinica, te maksimalnom kapacitetu istih.
-Sudionici| Vlasnik
-Okidači| Vlasnik pristupa formi za unos podataka o smještajnim jedinicama
-Preduvjet| Vlasnik je prijavljen u aplikaciju.
+Naziv| Unos i uklanjanje podataka iz voznog reda
+Kratki opis| Korisnik će moći unositi podatke u formu voznog reda , te također brisati i ažurirati.
+Sudionici| Korisnik i Sustav
+Okidači| Korisnik pristupa formi za unos i uklanjanje podataka u vozni red
+Preduvjet| Korisnik je zaposlenik poduzeća Gradski autobusi Varaždin.
 Stanje sustava nakon uspješnog izvršenja| Podaci su pohranjeni i vidljivi u aplikaciji.
-Iznimke| Unos nedozvoljenih znakova
+Iznimke| Unos podataka koji se preklapaju s drugim vozovima.
 Stanje sustava nakon pojave iznimke| Sustav šalje poruku o grešci i podaci nisu pohranjeni
-Standardni proces| (1) Vlasnik pristupa formi za unos podataka o smještajnim jedinicama <br/> (2) Sustav prikazuje formu za unos podataka<br/> (3) Vlasnik unosi nove podatke o smještajnim jedinicama<br/> (4) Sustav preuzima unesene podatke<br/> (5) Sustav provjerava ispravnost unesenih podataka<br/> (6) Podaci su pohranjeni i vidljivi u sustavu<br/> (7) Sustav šalje poruku o uspješnosti unosa<br/>
-Alternativni procesi| (1-5) kao i standardni procesi<br/> (6') Podaci nisu pohranjeni<br/> (7') Sustav šalje poruku o grešci<br/>
+Standardni proces| (1) Korisnik se prijavljuje u sustav <br/> (2) Sustav verificira prijavu <br/> (3) Sustav šalje formu za unos u vozni red <br/> (4) Korisnik unosi podatke u formu voznog reda <br/> (5)Sustav ažurira bazu podatak<br/> (6) Podaci su pohranjeni i vidljivi u sustavu<br/> (7) Sustav šalje poruku o uspješnosti unosa<br/>
+Alternativni procesi|  (4') Korisnik uklanja podatke iz voznog reda<br/> (6') Podaci nisu pohranjeni<br/> (7')Sustav šalje poruku o neuspješnosti unosa
 
 
 #### 2.2.2. Skice ekrana uključenih - Unos podataka o smještajnim jedinicama
-![Skica ekrana](https://github.com/foivz/pi22-zadace-kprevisic20/blob/2b27191cce7686dd427768d35d787da436e95373/Documentation/Skica-12-Unos.png)
+![Skica ekrana](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20164637.png)
 2. Skica ekrana
 
 #### 2.2.3. Dijagram slijeda - Unos podataka o smještajnim jedinicama
