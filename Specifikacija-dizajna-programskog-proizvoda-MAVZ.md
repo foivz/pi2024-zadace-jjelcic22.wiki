@@ -54,7 +54,7 @@ Kod klasa Forma_unosa i Vozni red imamo kompoziciju jer klasa Vozni_red uvijek n
 | Kreiranje izvještaja                    | Korisnicima će biti omogućeno kreiranje izvještaja koji je ispunjen    |
 |                                          | statističkim podacima.                                                  |
 | Sudionici                                | Korisnik i Sustav                                                       |
-| Okidači                                  |                                                                         |
+| Okidači                                  |   Korisnik zatražuje izvještaj podataka                                                                      |
 | Preduvjet                                | Korisnik je zaposlenik poduzeća Gradski autobusi Varaždin               |
 | Stanje sustava nakon uspješnog izvršenja | Sustav izdaje izvještaj s podacima koje je korisnik tražio             |
 | Iznimke                                  | Baza podataka je prazna                                                 |
@@ -78,7 +78,8 @@ Interakcija započinje tako što Vlasnik u FormaPretraživanja unosi nove podatk
 ![Dijagram aktivnosti korištenja](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/aktivnosti22.png)
 8. Dijagram aktivnosti
 
-U konkretan slučaj korištenja uključena su dva sudionika: vlasnik i Campify (sustav). Okidač slučaja korištenja je vlasnik pa početni čvor stavljamo u njegovu domenu odgovornosti. Vlasnik otvara formu za pretraživanje slobodnih smještajnih jedinica. Sustav dohvaća sve smještajne jedinice i nakon toga slijedi aktivnost _Provjeriti dostupnost smještajne jedinice_. Aktivnost započinje dohvaćanjem smještajne jedinice. Sustav provjerava postoji li sljedeća smještajna jedinica čiju dostupnost treba provjeriti te ako ne postoji sljedeća smještajna jedinica, aktivnost se završava. Ako postoji, provjerava se je li dohvaćena smještajna jedinica dostupna. Smještajna jedinica koja je dostupna sustav će označiti kao slobodnu, te se dohvaća sljedeća smještajna jedinica. Ako smještajna jedinica nije dostupna, sustav će samo dohvatiti sljedeću ako postoji. Nakon izlaska iz aktivnosti, sustav prikazuje sve slobodne smještajne jedinice, a vlasnik ih pregledava.
+U  slučaj korištenja uključena su dva sudionika: Korisnik i Sustav. Okidač slučaja korištenja je korisnikov zahtjev za izvještajem podataka iz sustava.
+Korisnik se prijavljuje u sustav , sustav verificira njegovu prijavu. Korisnik otvara formu za izvještaj i odabire željene podatke. Sustav dohvaća tražene podatke s time da provjerava sve moguće. Nakon pronalaska i odabira svih podataka koje je korisnik zatražio u svom zahtjevu , sustav šalje podatke korisniku.
 
 #### 2.3.5. Dijagram klasa - Kreiranje izvještaja
 ![Dijagram klasa](https://github.com/foivz/pi22-zadace-kprevisic20/blob/1c3d06ebdabaa494934467a8c3c5774010e76f4a/Documentation/CD2-Pretrazivanje.png)
