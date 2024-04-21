@@ -68,11 +68,11 @@ Kod klasa Forma_unosa i Vozni red imamo kompoziciju jer klasa Vozni_red uvijek n
 6. Skica ekrana
 
 #### 2.3.3. Dijagram slijeda - Kreiranje izvještaja
-![Dijagram slijeda](https://github.com/foivz/pi22-zadace-kprevisic20/blob/090ffd26fd6a48e46bdf7f0e11f0ca1d81d4136b/Documentation/SD2-Pretrazivanje.png)
+![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/onaj3.png)
 7. Dijagram slijeda
 
-U konkretan slučaj korištenja FormaPretraživanja predstavlja sučelje između sustava i nastavnika, te joj dodjeljujemo stereotip granice. Pretraživač možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole. SmještajnaJedinica dobiva stereotip entiteta jer ćemo iz ovog spremišta podataka dohvaćati smještajne jedinice. 
-Interakcija započinje tako što Vlasnik u FormaPretraživanja unosi nove podatke za pretraživanje slobodnih smještajnih jedinica. FormaPretraživanja šalje zahtjev da se pretraže slobodne jedinice, Pretraživač iz spremišta podataka SmještajnaJedinica dohvaća sve smještajne jedinice i provjerava ih jesu li dostupne. Ako slobodne smještajne jedinice postoje FormaPretraživanja će prikazati iste inače će prikazati poruku o nedostupnosti smještajnih jedinica.
+U  slučaj korištenja FormaIzvještaja nam  predstavlja sučelje između sustava i korisnika, te joj je dodijeljen stereotip granice. Sustav možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom  u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole. Baza dobiva stereotip entiteta jer ćemo iz ovog spremišta podataka dohvaćati dohvaćati statističke podatke. 
+Interakcija započinje tako što Korisnik u FormaIzvještaja šalje zahtjev za kreiranjem izvještaja. FormaIzvještaja šalje formu za kreiranje izvještaja ,a Korisnik ju ispunjava te nakon što je ispuni šalje nazad. Zatim se zahtjev za podacima šalje sustavu koji provjerava dostupnost podataka , zatim ih pronalazi te ih uzima iz baze te u obliku izvještaja šalje Korisniku , ako podaci nisu pronađeni šalje se poruka o neuspješnosti.
 
 #### 2.3.4. Dijagram aktivnosti - Kreiranje izvještaja
 ![Dijagram aktivnosti korištenja](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/aktivnosti22.png)
