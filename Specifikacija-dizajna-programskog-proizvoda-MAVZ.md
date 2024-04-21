@@ -64,24 +64,24 @@ Standardni proces| (1) Prijava korisnika u sustav<br/> (2) Sustav verificira pri
 
 Alternativni procesi| (6') Sustav šalje poruku kako ne posjeduje tražene podatke <br/>
 
-#### 2.3.2. Skice ekrana uključenih - Pretraživanje slobodnih smještajnih jedinica
+#### 2.3.2. Skice ekrana uključenih - Kreiranje izvještaja
 ![Skica ekrana](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20165936.png)
 6. Skica ekrana
 
-#### 2.3.3. Dijagram slijeda - Pretraživanje slobodnih smještajnih jedinica
-![Dijagram klasa](https://github.com/foivz/pi22-zadace-kprevisic20/blob/090ffd26fd6a48e46bdf7f0e11f0ca1d81d4136b/Documentation/SD2-Pretrazivanje.png)
+#### 2.3.3. Dijagram slijeda - Kreiranje izvještaja
+![Dijagram slijeda](https://github.com/foivz/pi22-zadace-kprevisic20/blob/090ffd26fd6a48e46bdf7f0e11f0ca1d81d4136b/Documentation/SD2-Pretrazivanje.png)
 7. Dijagram slijeda
 
 U konkretan slučaj korištenja FormaPretraživanja predstavlja sučelje između sustava i nastavnika, te joj dodjeljujemo stereotip granice. Pretraživač možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole. SmještajnaJedinica dobiva stereotip entiteta jer ćemo iz ovog spremišta podataka dohvaćati smještajne jedinice. 
 Interakcija započinje tako što Vlasnik u FormaPretraživanja unosi nove podatke za pretraživanje slobodnih smještajnih jedinica. FormaPretraživanja šalje zahtjev da se pretraže slobodne jedinice, Pretraživač iz spremišta podataka SmještajnaJedinica dohvaća sve smještajne jedinice i provjerava ih jesu li dostupne. Ako slobodne smještajne jedinice postoje FormaPretraživanja će prikazati iste inače će prikazati poruku o nedostupnosti smještajnih jedinica.
 
-#### 2.3.4. Dijagram aktivnosti - Pretraživanje slobodnih smještajnih jedinica
+#### 2.3.4. Dijagram aktivnosti - Kreiranje izvještaja
 ![Dijagram aktivnosti korištenja](https://github.com/foivz/pi22-zadace-kprevisic20/blob/5cfbe27af165d76968e42e461d828a8070b93dca/Documentation/AD2-Pretrazivanje.jpg)
 8. Dijagram aktivnosti
 
 U konkretan slučaj korištenja uključena su dva sudionika: vlasnik i Campify (sustav). Okidač slučaja korištenja je vlasnik pa početni čvor stavljamo u njegovu domenu odgovornosti. Vlasnik otvara formu za pretraživanje slobodnih smještajnih jedinica. Sustav dohvaća sve smještajne jedinice i nakon toga slijedi aktivnost _Provjeriti dostupnost smještajne jedinice_. Aktivnost započinje dohvaćanjem smještajne jedinice. Sustav provjerava postoji li sljedeća smještajna jedinica čiju dostupnost treba provjeriti te ako ne postoji sljedeća smještajna jedinica, aktivnost se završava. Ako postoji, provjerava se je li dohvaćena smještajna jedinica dostupna. Smještajna jedinica koja je dostupna sustav će označiti kao slobodnu, te se dohvaća sljedeća smještajna jedinica. Ako smještajna jedinica nije dostupna, sustav će samo dohvatiti sljedeću ako postoji. Nakon izlaska iz aktivnosti, sustav prikazuje sve slobodne smještajne jedinice, a vlasnik ih pregledava.
 
-#### 2.3.5. Dijagram klasa - Pretraživanje slobodnih smještajnih jedinica
+#### 2.3.5. Dijagram klasa - Kreiranje izvještaja
 ![Dijagram klasa](https://github.com/foivz/pi22-zadace-kprevisic20/blob/1c3d06ebdabaa494934467a8c3c5774010e76f4a/Documentation/CD2-Pretrazivanje.png)
 9. Dijagram klasa
 
