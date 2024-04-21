@@ -6,22 +6,21 @@
 U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Prijave" i "Registracije" imamo vezu `<<include>>` jer da bi se korisnik mogao prijaviti mora biti registriran. Također između "Očitavanje karte" i "Kupnja karte" jer da bi se karta očitala mora se prvo kupiti, "Definiranje voznog reda" i "Definiranje stanica" kako bi se mogao red definirati moramo imati prethodno definirane stanice.
 
 
-### 2.2. Specifikacija slučaja korištenja - Unos i uklanjanje podataka iz voznog reda
+### 2.2. Specifikacija slučaja korištenja - Unos  podataka u vozni red
 
-#### 2.2.1. Detaljna specifikacija - Unos i uklanjanje podataka iz voznog reda
-
+#### 2.2.1. Detaljna specifikacija - Unos podataka u vozni
 Naziv|Opis
 ------|--------- 
-Naziv| Unos i uklanjanje podataka iz voznog reda
-Kratki opis| Korisnik će moći unositi podatke u formu voznog reda , te također brisati i ažurirati.
+Naziv| Unos podataka u vozni
+Kratki opis| Korisnik će moći unositi podatke u formu voznog reda .
 Sudionici| Korisnik i Sustav
-Okidači| Korisnik pristupa formi za unos i uklanjanje podataka u vozni red
+Okidači| Korisnik pristupa formi za unos  podataka u vozni red
 Preduvjet| Korisnik je zaposlenik poduzeća Gradski autobusi Varaždin.
 Stanje sustava nakon uspješnog izvršenja| Podaci su pohranjeni i vidljivi u aplikaciji.
 Iznimke| Unos podataka koji se preklapaju s drugim vozovima.
 Stanje sustava nakon pojave iznimke| Sustav šalje poruku o grešci i podaci nisu pohranjeni
 Standardni proces| (1) Korisnik se prijavljuje u sustav <br/> (2) Sustav verificira prijavu <br/> (3) Sustav šalje formu za unos u vozni red <br/> (4) Korisnik unosi podatke u formu voznog reda <br/> (5)Sustav ažurira bazu podatak<br/> (6) Podaci su pohranjeni i vidljivi u sustavu<br/> (7) Sustav šalje poruku o uspješnosti unosa<br/>
-Alternativni procesi|  (4') Korisnik uklanja podatke iz voznog reda<br/> (6') Podaci nisu pohranjeni<br/> (7')Sustav šalje poruku o neuspješnosti unosa
+Alternativni procesi|   (6') Podaci nisu pohranjeni<br/> (7')Sustav šalje poruku o neuspješnosti unosa
 
 
 #### 2.2.2. Skice ekrana uključenih - Unos podataka o smještajnim jedinicama
