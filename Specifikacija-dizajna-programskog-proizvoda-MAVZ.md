@@ -41,7 +41,7 @@ U konkretan slučaj korištenja uključena su dva sudionika: vlasnik i Campify (
 
 
 #### 2.2.5. Dijagram klasa - Unos podataka u vozni red
-![Dijagram klasa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/glase2.png)
+![Dijagram klasa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/glase3.png)
 5. Dijagram klasa
 
 U  slučaj korištenja imamo četri klase. Između klase Korisnik i Forma_unosa imamo osnovnu agregaciju jer klasa Korisnik koristi klasu Format_unosa. Između klase Korisnik i Vozni red imamo neusmjerenu asocijaciju jer klasa  korisnik zna za klasu Vozni_red. Klasa Dokument je generalizacija klasa Forma_unosa i Vozni red.
