@@ -44,7 +44,7 @@ U konkretan slučaj korištenja uključena su dva sudionika: vlasnik i Campify (
 ![Dijagram klasa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/klaseispavak.png)
 5. Dijagram klasa
 
-U  slučaj korištenja imamo četri klase. Između klase Korisnik i Forma_unosa imamo osnovnu agregaciju jer klasa Korisnik koristi klasu Format_unosa. Između klase Korisnik i Vozni red imamo neusmjerenu asocijaciju jer klasa  korisnik zna za klasu Vozni_red. Klasa Dokument je generalizacija klasa Forma_unosa i Vozni red.
+U  slučaj korištenja imamo šest klasa. Između klase Korisnik i Forma_unosa imamo osnovnu agregaciju jer klasa Korisnik koristi klasu Format_unosa. Između klase Korisnik i Vozni red imamo neusmjerenu asocijaciju jer klasa  korisnik zna za klasu Vozni_red. Klasa Dokument je generalizacija klasa Forma_unosa i Vozni red.
 Kod klasa Forma_unosa i Vozni red imamo kompoziciju jer klasa Vozni_red uvijek nastaje prema Formi_unosa.Dokument je u agregaciji sa sustavom , a sustav s bazom.
 
 ### 2.3. Specifikacija slučaja korištenja - Kreiranje izvještaja
@@ -88,10 +88,10 @@ Korisnik se prijavljuje u sustav , sustav verificira njegovu prijavu. Korisnik o
 U  slučaju korištenja imamo šest klasa. Između klase Korisnik i Forma_izvještaja imamo agregaciju iz razloga što korisnik ispunjava koristi formu, a s izvještajem imamo opću asocijaciju. Dokument_izv je generalizacija za Formu_izv i Izvještaj. Izvještaj je u agregaciji sa sustavom je ga koristi kako bi dobio podatke iz baze podataka , baza je također u agregaciji s bazom.
 
 ### 2.4. Kompletan dijagram klasa
-![Kompletan dijagram klasa](https://github.com/foivz/pi22-zadace-kprevisic20/blob/c54d115fdc711638aeb7e129f96429dd0da6cdbd/Documentation/CD0-Kompletan.png)
+![Kompletan dijagram klasa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/klasesvee.png)
 10. Kompletan dijagram klasa
 
-U kompletnom dijagramu klasa imamo sedam klasa. Između klase Osoba i Vlasnik imamo generalizaciju jer klasa Osoba poopćenje (generalizacija) onoga što se u stvarnosti pojavljuje u više oblika. Između klase Vlasnik i FormaUnosa, FormaPretrazivanja, SmjestajnaJedinica imamo usmjerene asocijacije jer klasa Vlasnik zna za klasu FormaUnosa, FormaPretrazivanja, SmjestajnaJedinica i može pristupiti njenim vidljivim atributima i operacijama, dok obrnuto ne vrijedi. Klasa FormaUnosa metodom btnUnesi dohvaća objekt klase Unositelj, pa između ovih dviju klasa crtamo vezu osnovne agregacije, isti slučaj je kod klase FormaPretrazivanja i Pretrazivac. Također osnovnu agregaciju imamo između klase Pretrazivac i klase SmjestajnaJedinica jer metodom DohvatiSJ klasa Pretrazivac dohvaća sve objekte klase SmjestajnaJedinica. Instanca klase SmještajnaJedinica uvijek nastaje unutar već postojeće instance klase Unositelj pa ćemo tu vezu prikazati kao kompoziciju. 
+U kompletnom dijagramu klasa imamo devet klasa. Naspram zasebnih dijagrama nemamo nikakvih novih povezivanja to jest poznavanja,agregacija i slično. Povezanosti su ostale jednake kao i kod zasebnih dijagrama klasa.
 
 ### 2.5. Kompletan model podataka (ERA dijagram)
 ![Kompletan model podataka](https://github.com/foivz/pi22-zadace-kprevisic20/blob/884643ede46ec0d4d9d1befc677bb739c6abc2d4/Documentation/ERD-Kompletan.png)
