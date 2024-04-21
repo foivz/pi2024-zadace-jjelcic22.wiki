@@ -8,7 +8,7 @@ U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Pr
 
 ### 2.2. Specifikacija slučaja korištenja - Unos  podataka u vozni red
 
-#### 2.2.1. Detaljna specifikacija - Unos podataka u vozni
+#### 2.2.1. Detaljna specifikacija - Unos podataka u vozni red
 Naziv|Opis
 ------|--------- 
 Naziv| Unos podataka u vozni red
@@ -23,11 +23,11 @@ Standardni proces| (1) Korisnik se prijavljuje u sustav <br/> (2) Sustav verific
 Alternativni procesi|   (6') Podaci nisu pohranjeni<br/> (7')Sustav šalje poruku o neuspješnosti unosa <br>
 
 
-#### 2.2.2. Skice ekrana uključenih - Unos podataka o smještajnim jedinicama
+#### 2.2.2. Skice ekrana uključenih - Unos podataka u vozni red
 ![Skica ekrana](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20164637.png)
 
-#### 2.2.3. Dijagram slijeda - Unos podataka o smještajnim jedinicama
-![Dijagram slijeda](https://github.com/foivz/pi22-zadace-kprevisic20/blob/c54d115fdc711638aeb7e129f96429dd0da6cdbd/Documentation/SD1-Unos.png)
+#### 2.2.3. Dijagram slijeda - Unos podataka u vozni red
+![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-04-21%20191441.png)
 3. Dijagram slijeda
 
 U konkretan slučaj korištenja FormaUnosa predstavlja sučelje između sustava i nastavnika, te joj dodjeljujemo stereotip granice. Unositelj možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole (engl. control). SmještajnaJedinica dobiva stereotip entiteta (engl. entity) jer ćemo u ovom spremištu podataka unositi nove smještajne jedinice.
