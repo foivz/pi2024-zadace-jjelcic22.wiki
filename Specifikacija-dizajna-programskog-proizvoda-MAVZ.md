@@ -34,7 +34,7 @@ U  slučaju korištenja FormaUnosa predstavlja sučelje između sustava i korisn
 Interakcija započinje tako što Korisnik u FormaUnosa unosi nove podatke o voznom redu, Sustav preuzima unesene podatke i provjerava  ispravnost samih podataka. Ako je unos neispravan, FormaUnosa će prikazati poruku o neispravnosti , u suprotnom će Sustav stvoriti nove podatke o prijevozu na osnovu preuzetih podataka i pohraniti u spremište podataka Baza.
 
 #### 2.2.4. Dijagram aktivnosti - Unos podataka o smještajnim jedinicama
-![Dijagram aktivnosti](https://github.com/foivz/pi22-zadace-kprevisic20/blob/5cfbe27af165d76968e42e461d828a8070b93dca/Documentation/AD1-Unos.jpg)
+![Dijagram aktivnosti](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/dijakt.png)
 4. Dijagram aktivnosti
 
 U konkretan slučaj korištenja uključena su dva sudionika: vlasnik i Campify (sustav). Okidač slučaja korištenja je vlasnik pa početni čvor stavljamo u njegovu domenu odgovornosti. Vlasnik otvara formu za unos podataka i unosi odgovarajuće podatke o smještajnim jedinicama. Sustav preuzima unesene podatke i provjerava ih. Aktivnost _Provjeriti ispravnosti unesenih podataka_ odvija se tako da se dohvaća i ispituje svaki pojedinačni uneseni podatak, ako samo jedan podatak nije ispravan, sustav će označiti cijeli unos kao neispravan i aktivnost završava. Ako su dohvaćeni svi podaci i svaki uneseni podatak je bio ispravan sustav će unos označiti kao ispravan te aktivnost završava. Završetkom aktivnosti imamo grananje gdje se ispituje ispravnost unosa. Ako je unos neispravan sustav će prikazati poruku vlasniku o neispravnosti unesenih podataka inače će stvoriti nove smještajne jedinice, unijeti ih i prikazati poruku vlasniku o uspješnosti unosa.
