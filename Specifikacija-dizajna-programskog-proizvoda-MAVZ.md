@@ -1,6 +1,6 @@
 
 ## 2.1. Opis slučajeva korištenja
-![Dijagram slučajeva korištenja](https://github.com/foivz/pi22-zadace-kprevisic20/blob/090ffd26fd6a48e46bdf7f0e11f0ca1d81d4136b/Documentation/CD-Campify.png)
+![Dijagram slučajeva korištenja](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/fz8.png)
 1.Dijagram slučajeva korištenja
 
 U dijagramu slučaja korištenja nalaze se svi prioritetni zahtjevi. Između "Unos rezervacije" i "Prikaz izračunate cijene smještajne jedinice" imamo vezu `<<include>>` jer se izračunata cijena može samo prikazati nakon unosa rezervacije. Također između "Unosa podataka o smještajnim jedinicama" i "Promjena podataka o smještajnim jedinicama", "Definiranje stavki cjenika smještajnih jedinica", "Pretraživanje slobodnih smještajnih jedinica" imamo veze `<<include>>` jer podatke smještajnih jedinica ne možemo promijeniti, pretraživati i definirati za njih cijene sve dok nisu prvo uneseni.
