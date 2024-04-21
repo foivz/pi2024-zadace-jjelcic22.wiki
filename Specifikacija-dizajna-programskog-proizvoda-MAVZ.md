@@ -47,23 +47,25 @@ U konkretan slučaj korištenja uključena su dva sudionika: vlasnik i Campify (
 U  slučaj korištenja imamo četri klase. Između klase Korisnik i Forma_unosa imamo osnovnu agregaciju jer klasa Korisnik koristi klasu Format_unosa. Između klase Korisnik i Vozni red imamo neusmjerenu asocijaciju jer klasa  korisnik zna za klasu Vozni_red. Klasa Dokument je generalizacija klasa Forma_unosa i Vozni red.
 Kod klasa Forma_unosa i Vozni red imamo kompoziciju jer klasa Vozni_red uvijek nastaje prema Formi_unosa.
 
-### 2.3. Specifikacija slučaja korištenja - Pretraživanje slobodnih smještajnih jedinica
-#### 2.3.1. Detaljna specifikacija - Pretraživanje slobodnih smještajnih jedinica
+### 2.3. Specifikacija slučaja korištenja - Kreiranje izvještaja
+#### 2.3.1. Detaljna specifikacija - Kreiranje izvještaja
 Naziv|Opis
 ------|---------
-Naziv| Pretraživanje slobodnih smještajnih jedinica
-Kratki opis| Vlasnicima treba biti omogućeno pretraživanje slobodnih smještajnih jedinica ovisno o željenom terminu i potrebnom kapacitetu smještajne jedinice kako bi prema tome mogli dati budućem gostu informacije za rezervaciju.
-Sudionici| Vlasnik
+Naziv| Kreiranje izvještaja
+Kratki opis| Korisnicima će biti omogućeno kreiranje izvještaja koji je ispunjen statističkim podacima.
+Sudionici| Korisnik i Sustav
 Okidači|
-Preduvjet| Vlasnik je prijavljen u aplikaciju, Postoje podaci o smještajnim jedinicama
-Stanje sustava nakon uspješnog izvršenja| Sustav prikazuje slobodne smještajne jedinice koje odgovaraju zahtjevima vlasnika
-Iznimke| Nema dostupni smještajnih jedinica
-Stanje sustava nakon pojave iznimke| Sustav prikazuje poruku o nedostupnosti smještajnih jedinica
-Standardni proces| (1) Vlasnik pristupa formi za pretraživanje slobodnih smještajnih jedinica<br/> (2) Sustav prikazuje formu za pretraživanje<br/> (3) Vlasnik unosi željeni termin, vrstu smještaja i potrebni kapaciteta za traženje slobodnih smještajnih jedinica<br/> (4) Sustav dohvaća sve smještajne jedinice<br/> (5) Sustav provjerava smještajne jedinice prema unesenim zahtjevima<br/> (6) Sustav prikazuje slobodne smještajne jedinice koje odgovaraju zahtjevima vlasnika<br/>
-Alternativni procesi| (1-5) kao i standardni<br/> (6') Sustav prikazuje poruku o nedostupnosti smještajnih jedinica<br/>
+Preduvjet| Korisnik je zaposlenik poduzeća Gradski autobusi Varaždin
+Stanje sustava nakon uspješnog izvršenja| Sustav izdaje izvještaj s podacima koje je korisnik tražio
+Iznimke| Baza podataka je prazna
+Stanje sustava nakon pojave iznimke| Sustav je prazan te ne može prikazati nikakve podatke
+Standardni proces| (1) Prijava korisnika u sustav<br/> (2) Sustav verificira prijavu<br/> (3) Korisnik daje zahtjev za izradu izvještaja <br/> (4) Sustav 
+ šalje formu za kreiranje izvještaja <br/> (5) Korisnik odabire željene podatke <br/> (6) Sustav šalje podatke korisniku podatke u obliku izvještaja<br/>
+
+Alternativni procesi| (6') Sustav šalje poruku kako ne posjeduje tražene podatke <br/>
 
 #### 2.3.2. Skice ekrana uključenih - Pretraživanje slobodnih smještajnih jedinica
-![Skica ekrana](https://github.com/foivz/pi22-zadace-kprevisic20/blob/2b27191cce7686dd427768d35d787da436e95373/Documentation/Skica-11-Pretrazivanje.png)
+![Skica ekrana](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20165936.png)
 6. Skica ekrana
 
 #### 2.3.3. Dijagram slijeda - Pretraživanje slobodnih smještajnih jedinica
