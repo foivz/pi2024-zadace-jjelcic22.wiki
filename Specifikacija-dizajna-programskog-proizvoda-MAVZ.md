@@ -49,20 +49,19 @@ Kod klasa Forma_unosa i Vozni red imamo kompoziciju jer klasa Vozni_red uvijek n
 
 ### 2.3. Specifikacija slučaja korištenja - Kreiranje izvještaja
 #### 2.3.1. Detaljna specifikacija - Kreiranje izvještaja
-Naziv|Opis
-------|---------
-Naziv| Kreiranje izvještaja
-Kratki opis| Korisnicima će biti omogućeno kreiranje izvještaja koji je ispunjen statističkim podacima.
-Sudionici| Korisnik i Sustav
-Okidači|
-Preduvjet| Korisnik je zaposlenik poduzeća Gradski autobusi Varaždin
-Stanje sustava nakon uspješnog izvršenja| Sustav izdaje izvještaj s podacima koje je korisnik tražio
-Iznimke| Baza podataka je prazna
-Stanje sustava nakon pojave iznimke| Sustav je prazan te ne može prikazati nikakve podatke
-Standardni proces| (1) Prijava korisnika u sustav<br/> (2) Sustav verificira prijavu<br/> (3) Korisnik daje zahtjev za izradu izvještaja <br/> 
-<br/>(4) Sustav šalje formu za kreiranje izvještaja <br/> (5) Korisnik odabire željene podatke <br/> (6) Sustav šalje podatke korisniku podatke u obliku izvještaja<br/>
+| Naziv                                    | Opis                                                                    |
+|------------------------------------------|-------------------------------------------------------------------------|
+| Kreiranje izvještaja                    | Korisnicima će biti omogućeno kreiranje izvještaja koji je ispunjen    |
+|                                          | statističkim podacima.                                                  |
+| Sudionici                                | Korisnik i Sustav                                                       |
+| Okidači                                  |                                                                         |
+| Preduvjet                                | Korisnik je zaposlenik poduzeća Gradski autobusi Varaždin               |
+| Stanje sustava nakon uspješnog izvršenja | Sustav izdaje izvještaj s podacima koje je korisnik tražio             |
+| Iznimke                                  | Baza podataka je prazna                                                 |
+| Stanje sustava nakon pojave iznimke      | Sustav je prazan te ne može prikazati nikakve podatke                  |
+| Standardni proces                       | (1) Prijava korisnika u sustav<br/> (2) Sustav verificira prijavu<br/> (3) Korisnik daje zahtjev za izradu izvještaja <br/> (4) Sustav šalje formu za kreiranje izvještaja <br/> (5) Korisnik odabire željene podatke <br/> (6) Sustav šalje podatke korisniku podatke u obliku izvještaja<br/> |
+| Alternativni procesi                    | (6') Sustav šalje poruku kako ne posjeduje tražene podatke             |
 
-Alternativni procesi| (6') Sustav šalje poruku kako ne posjeduje tražene podatke <br/>
 
 #### 2.3.2. Skice ekrana uključenih - Kreiranje izvještaja
 ![Skica ekrana](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-03-24%20165936.png)
