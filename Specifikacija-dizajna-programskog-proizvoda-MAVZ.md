@@ -41,11 +41,11 @@ U konkretan slučaj korištenja uključena su dva sudionika: vlasnik i Campify (
 
 
 #### 2.2.5. Dijagram klasa - Unos podataka u vozni red
-![Dijagram klasa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/klase3.png)
+![Dijagram klasa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/klaseispavak.png)
 5. Dijagram klasa
 
 U  slučaj korištenja imamo četri klase. Između klase Korisnik i Forma_unosa imamo osnovnu agregaciju jer klasa Korisnik koristi klasu Format_unosa. Između klase Korisnik i Vozni red imamo neusmjerenu asocijaciju jer klasa  korisnik zna za klasu Vozni_red. Klasa Dokument je generalizacija klasa Forma_unosa i Vozni red.
-Kod klasa Forma_unosa i Vozni red imamo kompoziciju jer klasa Vozni_red uvijek nastaje prema Formi_unosa.
+Kod klasa Forma_unosa i Vozni red imamo kompoziciju jer klasa Vozni_red uvijek nastaje prema Formi_unosa.Dokument je u agregaciji sa sustavom , a sustav s bazom.
 
 ### 2.3. Specifikacija slučaja korištenja - Kreiranje izvještaja
 #### 2.3.1. Detaljna specifikacija - Kreiranje izvještaja
@@ -82,10 +82,10 @@ U  slučaj korištenja uključena su dva sudionika: Korisnik i Sustav. Okidač s
 Korisnik se prijavljuje u sustav , sustav verificira njegovu prijavu. Korisnik otvara formu za izvještaj i odabire željene podatke. Sustav dohvaća tražene podatke s time da provjerava sve moguće. Nakon pronalaska i odabira svih podataka koje je korisnik zatražio u svom zahtjevu , sustav šalje podatke korisniku.
 
 #### 2.3.5. Dijagram klasa - Kreiranje izvještaja
-![Dijagram klasa](https://github.com/foivz/pi22-zadace-kprevisic20/blob/1c3d06ebdabaa494934467a8c3c5774010e76f4a/Documentation/CD2-Pretrazivanje.png)
+![Dijagram klasa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/klasee212.png)
 9. Dijagram klasa
 
-U konkretan slučaj korištenja imamo pet klasa. Između klase Osoba i Vlasnik imamo generalizaciju jer klasa Osoba poopćenje (generalizacija) onoga što se u stvarnosti pojavljuje u više oblika. Između klase Vlasnik i FormaPretrazivanja, SmjestajnaJedinica imamo usmjerene asocijacije jer klasa Vlasnik zna za klasu FormaPretrazivanja, SmjestajnaJedinica i može pristupiti njenim vidljivim atributima i operacijama, dok obrnuto ne vrijedi. Klasa FormaPretrazivanja metodom btnPretrazi dohvaća objekt klase Pretrazivac, pa između ovih dviju klasa crtamo vezu osnovne agregacije. Također osnovnu agregaciju imamo između klase Pretrazivac i klase SmjestajnaJedinica jer metodom DohvatiSJ klasa Pretrazivac dohvaća sve objekte klase SmjestajnaJedinica.
+U  slučaju korištenja imamo šest klasa. Između klase Korisnik i Forma_izvještaja imamo agregaciju iz razloga što korisnik ispunjava koristi formu, a s izvještajem imamo opću asocijaciju. Dokument_izv je generalizacija za Formu_izv i Izvještaj. Izvještaj je u agregaciji sa sustavom je ga koristi kako bi dobio podatke iz baze podataka , baza je također u agregaciji s bazom.
 
 ### 2.4. Kompletan dijagram klasa
 ![Kompletan dijagram klasa](https://github.com/foivz/pi22-zadace-kprevisic20/blob/c54d115fdc711638aeb7e129f96429dd0da6cdbd/Documentation/CD0-Kompletan.png)
