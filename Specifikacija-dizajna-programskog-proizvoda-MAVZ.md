@@ -30,8 +30,8 @@ Alternativni procesi|   (6') Podaci nisu pohranjeni<br/> (7')Sustav šalje poruk
 ![Dijagram slijeda](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/Screenshot%202024-04-21%20191441.png)
 3. Dijagram slijeda
 
-U konkretan slučaj korištenja FormaUnosa predstavlja sučelje između sustava i nastavnika, te joj dodjeljujemo stereotip granice. Unositelj možemo promatrati kao kontrolni element koji upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole (engl. control). SmještajnaJedinica dobiva stereotip entiteta (engl. entity) jer ćemo u ovom spremištu podataka unositi nove smještajne jedinice.
-Interakcija započinje tako što Vlasnik u FormaUnosa unosi nove podatke o smještajnoj jedinici, Unositelj preuzimati unesene podatke i provjerava njihovu ispravnost. Ako je unos neispravan, FormaUnosa će prikazati poruku o neispravnosti podataka inače će unositelj stvoriti nove smještajne jedinice na osnovu preuzetih podataka i pohraniti u spremište podataka SmještajnaJedinica
+U  slučaju korištenja FormaUnosa predstavlja sučelje između sustava i korisnika, te joj je dodijeljen stereotip granice. Sustav možemo promatrati kao kontrolni element , jer upravlja tijekom interakcije i koordinacijom drugih objekata uključenih u slučaj korištenja, pa mu dodjeljujemo stereotip kontrole . Baza dobiva stereotip entiteta  jer ćemo u ovom spremištu podataka unositi nove podatke o voznom redu.
+Interakcija započinje tako što Korisnik u FormaUnosa unosi nove podatke o voznom redu, Sustav preuzima unesene podatke i provjerava  ispravnost samih podataka. Ako je unos neispravan, FormaUnosa će prikazati poruku o neispravnosti , u suprotnom će Sustav stvoriti nove podatke o prijevozu na osnovu preuzetih podataka i pohraniti u spremište podataka Baza.
 
 #### 2.2.4. Dijagram aktivnosti - Unos podataka o smještajnim jedinicama
 ![Dijagram aktivnosti](https://github.com/foivz/pi22-zadace-kprevisic20/blob/5cfbe27af165d76968e42e461d828a8070b93dca/Documentation/AD1-Unos.jpg)
