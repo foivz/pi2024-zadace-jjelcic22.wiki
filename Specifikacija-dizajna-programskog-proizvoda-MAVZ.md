@@ -44,7 +44,8 @@ U konkretan slučaj korištenja uključena su dva sudionika: vlasnik i Campify (
 ![Dijagram klasa](https://github.com/foivz/pi2024-zadace-jjelcic22/blob/master/Documentation/klase1.png)
 5. Dijagram klasa
 
-U konkretan slučaj korištenja imamo pet klasa. Između klase Osoba i Vlasnik imamo generalizaciju jer klasa Osoba poopćenje (generalizacija) onoga što se u stvarnosti pojavljuje u više oblika. Između klase Vlasnik i FormaUnosa, SmjestajnaJedinica imamo usmjerene asocijacije jer klasa Vlasnik zna za klasu FormaUnosa, SmjestajnaJedinica i može pristupiti njenim vidljivim atributima i operacijama, dok obrnuto ne vrijedi. Klasa FormaUnosa metodom btnUnesi dohvaća objekt klase Unositelj, pa između ovih dviju klasa crtamo vezu osnovne agregacije. Instanca klase SmještajnaJedinica uvijek nastaje unutar već postojeće instance klase Unositelj pa ćemo tu vezu prikazati kao kompoziciju.
+U  slučaj korištenja imamo četri klase. Između klase Korisnik i Forma_unosa imamo osnovnu agregaciju jer klasa Korisnik koristi klasu Format_unosa. Između klase Korisnik i Vozni red imamo neusmjerenu asocijaciju jer klasa  korisnik zna za klasu Vozni_red. Klasa Dokument je generalizacija klasa Forma_unosa i Vozni red.
+Kod klasa Forma_unosa i Vozni red imamo kompoziciju jer klasa Vozni_red uvijek nastaje prema Formi_unosa.
 
 ### 2.3. Specifikacija slučaja korištenja - Pretraživanje slobodnih smještajnih jedinica
 #### 2.3.1. Detaljna specifikacija - Pretraživanje slobodnih smještajnih jedinica
